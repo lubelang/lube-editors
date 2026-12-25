@@ -1,0 +1,370 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Lube",
+  "scopeName": "source.lube",
+  "fileTypes": ["lube"],
+  "patterns": [{ "include": "#code" }],
+  "repository": {
+    "code": {
+      "patterns": [
+        { "include": "#comments" },
+        { "include": "#strings" },
+        { "include": "#package-line" },
+        { "include": "#package-import" },
+        { "include": "#is-qualified" },
+        { "include": "#class" },
+        { "include": "#constructor" },
+        { "include": "#function" },
+        { "include": "#on-block" },
+        { "include": "#declaration" },
+        { "include": "#for-loop" },
+        { "include": "#catch" },
+        { "include": "#keywords" },
+        { "include": "#types" },
+        { "include": "#builtin-constants" },
+        { "include": "#builtin-functions" },
+        { "include": "#member" },
+        { "include": "#object-key" },
+        { "include": "#function-call" },
+        { "include": "#numbers" },
+        { "include": "#operators" },
+        { "include": "#punctuation" },
+        { "include": "#identifiers" }
+      ]
+    },
+
+    "comments": {
+      "patterns": [
+        {
+          "match": "^(#strict)\\s*$",
+          "captures": { "1": { "name": "keyword.control.directive.strict.lube" } }
+        },
+        {
+          "name": "comment.line.number-sign.lube",
+          "match": "(#).*$",
+          "captures": { "1": { "name": "punctuation.definition.comment.lube" } }
+        },
+        {
+          "name": "comment.line.double-slash.lube",
+          "match": "(//).*$",
+          "captures": { "1": { "name": "punctuation.definition.comment.lube" } }
+        }
+      ]
+    },
+
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.lube",
+          "begin": "\"",
+          "end": "\"",
+          "beginCaptures": { "0": { "name": "punctuation.definition.string.begin.lube" } },
+          "endCaptures": { "0": { "name": "punctuation.definition.string.end.lube" } },
+          "patterns": [{ "include": "#escapes" }, { "include": "#interpolation" }]
+        },
+        {
+          "name": "string.quoted.single.lube",
+          "begin": "'",
+          "end": "'",
+          "beginCaptures": { "0": { "name": "punctuation.definition.string.begin.lube" } },
+          "endCaptures": { "0": { "name": "punctuation.definition.string.end.lube" } },
+          "patterns": [{ "include": "#escapes" }]
+        }
+      ]
+    },
+
+    "escapes": {
+      "patterns": [
+        {
+          "name": "constant.character.escape.lube",
+          "match": "\\\\(?:[ntr0e\\\\\"'{}]|x[0-9a-fA-F]{2}|u\\{[0-9a-fA-F]{1,6}\\}|$)"
+        },
+        { "name": "invalid.illegal.unknown-escape.lube", "match": "\\\\." }
+      ]
+    },
+
+    "interpolation": {
+      "name": "meta.template.expression.lube",
+      "contentName": "meta.embedded.line.lube",
+      "begin": "\\{",
+      "end": "\\}",
+      "beginCaptures": { "0": { "name": "punctuation.definition.template-expression.begin.lube" } },
+      "endCaptures": { "0": { "name": "punctuation.definition.template-expression.end.lube" } },
+      "patterns": [{ "include": "#nested-braces" }, { "include": "#code" }]
+    },
+
+    "nested-braces": {
+      "begin": "\\{",
+      "end": "\\}",
+      "beginCaptures": { "0": { "name": "punctuation.section.braces.begin.lube" } },
+      "endCaptures": { "0": { "name": "punctuation.section.braces.end.lube" } },
+      "patterns": [{ "include": "#nested-braces" }, { "include": "#code" }]
+    },
+
+    "nested-parens": {
+      "begin": "\\(",
+      "end": "\\)",
+      "beginCaptures": { "0": { "name": "punctuation.section.parens.begin.lube" } },
+      "endCaptures": { "0": { "name": "punctuation.section.parens.end.lube" } },
+      "patterns": [{ "include": "#nested-parens" }, { "include": "#code" }]
+    },
+
+    "function": {
+      "name": "meta.function.lube",
+      "begin": "\\b(fn)\\b\\s*([A-Za-z_][\\w]*)?\\s*(\\()",
+      "end": "(\\))(?:\\s*(:)\\s*([A-Za-z_]\\w*))?",
+      "beginCaptures": {
+        "1": { "name": "storage.type.function.lube" },
+        "2": { "name": "entity.name.function.lube" },
+        "3": { "name": "punctuation.definition.parameters.begin.lube" }
+      },
+      "endCaptures": {
+        "1": { "name": "punctuation.definition.parameters.end.lube" },
+        "2": { "name": "punctuation.separator.type.lube" },
+        "3": { "name": "entity.name.type.lube" }
+      },
+      "patterns": [{ "include": "#parameters" }]
+    },
+
+    "constructor": {
+      "name": "meta.function.constructor.lube",
+      "begin": "^\\s*\\b(constructor)\\s*(\\()",
+      "end": "\\)",
+      "beginCaptures": {
+        "1": { "name": "entity.name.function.constructor.lube" },
+        "2": { "name": "punctuation.definition.parameters.begin.lube" }
+      },
+      "endCaptures": { "0": { "name": "punctuation.definition.parameters.end.lube" } },
+      "patterns": [{ "include": "#parameters" }]
+    },
+
+    "parameters": {
+      "patterns": [
+        { "include": "#comments" },
+        {
+          "match": "(?:(?<=[(,])|^)\\s*(?:(mut)\\s+)?(?:(&)\\s*)?([A-Za-z_]\\w*)(?=\\s*(?:[,=):]|$|#|//))",
+          "captures": {
+            "1": { "name": "storage.modifier.lube" },
+            "2": { "name": "storage.modifier.reference.lube" },
+            "3": { "name": "variable.parameter.lube" }
+          }
+        },
+        {
+          "match": "(?<=[\\w\\s])(:)\\s*([A-Za-z_]\\w*)",
+          "captures": {
+            "1": { "name": "punctuation.separator.type.lube" },
+            "2": { "name": "entity.name.type.lube" }
+          }
+        },
+        { "include": "#nested-parens" },
+        { "include": "#code" }
+      ]
+    },
+
+    "package-line": {
+      "match": "^\\s*(package)\\s+([A-Za-z_]\\w*(?:\\.[A-Za-z_]\\w*)*)",
+      "captures": {
+        "1": { "name": "keyword.other.package.lube" },
+        "2": { "name": "entity.name.namespace.lube" }
+      }
+    },
+
+    "package-import": {
+      "match": "\\b(import)\\s+([A-Za-z_]\\w*(?:\\.(?:[A-Za-z_]\\w*|\\*))*)(?:\\s+(as)\\s+([A-Za-z_]\\w*))?",
+      "captures": {
+        "1": { "name": "keyword.control.import.lube" },
+        "2": { "name": "entity.name.namespace.lube" },
+        "3": { "name": "keyword.control.as.lube" },
+        "4": { "name": "variable.other.readwrite.alias.lube" }
+      }
+    },
+
+    "is-qualified": {
+      "match": "\\b(is)\\s+((?:[A-Za-z_]\\w*\\.)+)([A-Za-z_]\\w*)",
+      "captures": {
+        "1": { "name": "keyword.operator.expression.is.lube" },
+        "2": { "name": "entity.name.namespace.lube" },
+        "3": { "name": "entity.name.type.lube" }
+      }
+    },
+
+    "class": {
+      "match": "\\b(class)\\s+([A-Za-z_]\\w*)(?:\\s+(extends)\\s+([A-Za-z_]\\w*))?",
+      "captures": {
+        "1": { "name": "storage.type.class.lube" },
+        "2": { "name": "entity.name.type.class.lube" },
+        "3": { "name": "storage.modifier.extends.lube" },
+        "4": { "name": "entity.other.inherited-class.lube" }
+      }
+    },
+
+    "on-block": {
+      "name": "meta.on.lube",
+      "begin": "^\\s*(on)\\b",
+      "beginCaptures": { "1": { "name": "keyword.control.on.lube" } },
+      "end": "(?=\\{)|$",
+      "patterns": [
+        { "include": "#comments" },
+        {
+          "begin": "\\(",
+          "end": "\\)",
+          "beginCaptures": { "0": { "name": "punctuation.definition.parameters.begin.lube" } },
+          "endCaptures": { "0": { "name": "punctuation.definition.parameters.end.lube" } },
+          "patterns": [{ "include": "#parameters" }]
+        },
+        {
+          "begin": "\\b(when)\\b",
+          "beginCaptures": { "1": { "name": "keyword.control.conditional.when.lube" } },
+          "end": "(?=\\{)|$",
+          "patterns": [{ "include": "#code" }]
+        },
+        { "name": "punctuation.separator.comma.lube", "match": "," },
+        { "name": "variable.language.this.lube", "match": "\\bthis\\b" },
+        {
+          "match": "(?<!\\.)(\\.)\\s*([A-Za-z_]\\w*)",
+          "captures": {
+            "1": { "name": "punctuation.accessor.lube" },
+            "2": { "name": "variable.other.property.lube" }
+          }
+        },
+        { "name": "variable.other.readwrite.watched.lube", "match": "\\b[A-Za-z_]\\w*\\b" }
+      ]
+    },
+
+    "declaration": {
+      "match": "\\b(imut|mut)\\s+([A-Za-z_]\\w*)",
+      "captures": {
+        "1": { "name": "storage.type.lube" },
+        "2": { "name": "variable.other.readwrite.declaration.lube" }
+      }
+    },
+
+    "for-loop": {
+      "match": "\\b(for)\\s+([A-Za-z_]\\w*)(?:\\s*(,)\\s*([A-Za-z_]\\w*))?\\s+(in)\\b",
+      "captures": {
+        "1": { "name": "keyword.control.loop.lube" },
+        "2": { "name": "variable.other.readwrite.declaration.lube" },
+        "3": { "name": "punctuation.separator.comma.lube" },
+        "4": { "name": "variable.other.readwrite.declaration.lube" },
+        "5": { "name": "keyword.control.loop.lube" }
+      }
+    },
+
+    "catch": {
+      "match": "\\b(catch)\\s+([A-Za-z_]\\w*)",
+      "captures": {
+        "1": { "name": "keyword.control.trycatch.lube" },
+        "2": { "name": "variable.other.readwrite.declaration.lube" }
+      }
+    },
+
+    "keywords": {
+      "patterns": [
+        { "name": "keyword.control.import.lube", "match": "\\bimport\\b" },
+        { "name": "keyword.control.conditional.lube", "match": "\\b(if|else)\\b" },
+        { "name": "keyword.control.loop.lube", "match": "\\b(while|for)\\b" },
+        { "name": "keyword.control.flow.lube", "match": "\\b(return|break|continue|throw)\\b" },
+        { "name": "keyword.control.trycatch.lube", "match": "\\b(try|catch)\\b" },
+        { "name": "keyword.control.unsafe.lube", "match": "\\bunsafe\\b" },
+        { "name": "keyword.operator.expression.in.lube", "match": "\\bin\\b" },
+        { "name": "keyword.operator.expression.is.lube", "match": "\\bis\\b" },
+        { "name": "keyword.control.on.lube", "match": "\\bon\\b" },
+        { "name": "keyword.other.package.lube", "match": "\\bpackage\\b" },
+        { "name": "variable.language.this.lube", "match": "\\bthis\\b" },
+        { "name": "variable.language.super.lube", "match": "\\bsuper\\b" },
+        { "name": "storage.type.class.lube", "match": "\\bclass\\b" },
+        { "name": "storage.modifier.extends.lube", "match": "\\bextends\\b" },
+        { "name": "keyword.operator.logical.lube", "match": "\\b(and|or|not)\\b" },
+        { "name": "storage.type.lube", "match": "\\b(imut|mut)\\b" },
+        { "name": "storage.type.function.lube", "match": "\\bfn\\b" },
+        { "name": "constant.language.boolean.lube", "match": "\\b(true|false)\\b" },
+        { "name": "invalid.illegal.nil.lube", "match": "\\bnil\\b" }
+      ]
+    },
+
+    "types": {
+      "name": "support.type.lube",
+      "match": "\\b(str|String|Number|Bool|Object|Map|List|Function|Range|Channel|Isolate|Bytes|Money|u?int(?:8|16|32|64))\\b"
+    },
+
+    "builtin-constants": {
+      "patterns": [
+        { "name": "support.constant.lube", "match": "\\b(PI|INF)\\b" },
+        { "name": "variable.language.args.lube", "match": "\\bargs\\b" }
+      ]
+    },
+
+    "builtin-functions": {
+      "name": "support.function.builtin.lube",
+      "match": "\\b(print|write|input|read_file|write_file|append_file|exit|clock|time|type|repr|num|int|bool|push|pop|insert|remove|delete|clear|len|slice|reverse|sort|contains|index_of|join|zip|list|keys|values|items|has|get|map|filter|each|reduce|find|find_index|any|all|sum|min|max|range|upper|lower|trim|split|replace|starts_with|ends_with|chars|ord|chr|pad_left|pad_right|fixed|abs|floor|ceil|round|sqrt|pow|sin|cos|tan|atan2|log|exp|random|random_int|seed|choice|shuffle|class_of|parent_of|fields|methods|signature|get_field|set_field|call_method|has_method|classes|find_class|globals|channel|send|receive|try_receive|close|take|spawn|cores|parallel_map|now|sleep|m|currency|add_currency|band|bor|bxor|bnot|shl|shr|rotl|rotr|clz|ctz|popcount|bswap|wrapping_add|wrapping_sub|wrapping_mul|wrapping_neg|saturating_add|saturating_sub|saturating_mul|bit_cast_f32|bit_cast_u32|bit_cast_f64|bit_cast_u64|assert|hot_reload)\\b(?=\\s*\\()"
+    },
+
+    "member": {
+      "patterns": [
+        {
+          "match": "(?<!\\.)(\\.)\\s*([A-Za-z_]\\w*)(?=\\s*\\()",
+          "captures": {
+            "1": { "name": "punctuation.accessor.lube" },
+            "2": { "name": "entity.name.function.member.lube" }
+          }
+        },
+        {
+          "match": "(?<!\\.)(\\.)\\s*([A-Za-z_]\\w*)",
+          "captures": {
+            "1": { "name": "punctuation.accessor.lube" },
+            "2": { "name": "variable.other.property.lube" }
+          }
+        }
+      ]
+    },
+
+    "object-key": {
+      "match": "\\b([A-Za-z_]\\w*)\\s*(?=:)",
+      "captures": { "1": { "name": "meta.object-literal.key.lube variable.other.property.lube" } }
+    },
+
+    "function-call": {
+      "match": "\\b([A-Za-z_]\\w*)(?=\\s*\\()",
+      "captures": { "1": { "name": "entity.name.function.call.lube" } }
+    },
+
+    "numbers": {
+      "patterns": [
+        { "name": "constant.numeric.hex.lube", "match": "\\b0[xX][0-9a-fA-F][0-9a-fA-F_]*\\b" },
+        { "name": "constant.numeric.decimal.lube", "match": "\\b\\d[\\d_]*(?:\\.\\d[\\d_]*)?(?:[eE][+-]?\\d+)?\\b" }
+      ]
+    },
+
+    "operators": {
+      "patterns": [
+        { "name": "invalid.illegal.old-pipe.lube", "match": "\\|>" },
+        { "name": "keyword.operator.pipe.lube", "match": "\\|(?!\\|)" },
+        { "name": "storage.type.function.arrow.lube", "match": "=>" },
+        { "name": "keyword.operator.range.lube", "match": "\\.\\.=?" },
+        { "name": "keyword.operator.assignment.compound.lube", "match": "<<=|>>=|[-+*/%&^]=" },
+        { "name": "keyword.operator.bitwise.lube", "match": "<<|>>|\\^|~" },
+        { "name": "keyword.operator.comparison.lube", "match": "==|!=|<=|>=|<|>" },
+        { "name": "keyword.operator.logical.lube", "match": "&&|\\|\\||!" },
+        { "name": "keyword.operator.assignment.lube", "match": "=" },
+        { "name": "keyword.operator.arithmetic.lube", "match": "\\*\\*|[-+*/%@]" },
+        { "name": "storage.modifier.reference.lube", "match": "&" }
+      ]
+    },
+
+    "punctuation": {
+      "patterns": [
+        { "name": "punctuation.separator.comma.lube", "match": "," },
+        { "name": "punctuation.terminator.statement.lube", "match": ";" },
+        { "name": "punctuation.separator.key-value.lube", "match": ":" },
+        { "name": "punctuation.separator.continuation.lube", "match": "\\\\(?=\\s*$)" }
+      ]
+    },
+
+    "identifiers": {
+      "patterns": [
+        { "name": "variable.other.constant.lube", "match": "\\b[A-Z][A-Z0-9_]*\\b" },
+        { "name": "variable.other.readwrite.lube", "match": "\\b[A-Za-z_]\\w*\\b" }
+      ]
+    }
+  }
+}

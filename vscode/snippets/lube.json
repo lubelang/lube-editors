@@ -1,0 +1,195 @@
+{
+  "Function": {
+    "prefix": "fn",
+    "body": [
+      "fn ${1:name}(${2:params}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Function declaration"
+  },
+  "One-expression function": {
+    "prefix": "fne",
+    "body": [
+      "fn ${1:name}(${2:params}) => ${0:expression}"
+    ],
+    "description": "Function whose body is one expression"
+  },
+  "Typed function": {
+    "prefix": "fnt",
+    "body": [
+      "fn ${1:name}(${2:x}: ${3:Number}): ${4:Number} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Function with typed parameters and a return type"
+  },
+  "Anonymous function": {
+    "prefix": "lambda",
+    "body": [
+      "fn(${1:x}) => ${0:x}"
+    ],
+    "description": "Anonymous function (closure)"
+  },
+  "If": {
+    "prefix": "if",
+    "body": [
+      "if ${1:condition} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "If statement"
+  },
+  "If / else": {
+    "prefix": "ife",
+    "body": [
+      "if ${1:condition} {",
+      "\t$2",
+      "} else {",
+      "\t$0",
+      "}"
+    ],
+    "description": "If / else statement"
+  },
+  "Else if": {
+    "prefix": "elif",
+    "body": [
+      "else if ${1:condition} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Else-if branch"
+  },
+  "While": {
+    "prefix": "while",
+    "body": [
+      "while ${1:condition} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "While loop"
+  },
+  "For each": {
+    "prefix": "for",
+    "body": [
+      "for ${1:item} in ${2:items} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Loop over a list, string, range or object"
+  },
+  "For with index": {
+    "prefix": "fori",
+    "body": [
+      "for ${1:i}, ${2:item} in ${3:items} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Loop over a list with each item's index"
+  },
+  "For key, value": {
+    "prefix": "fork",
+    "body": [
+      "for ${1:key}, ${2:value} in ${3:object} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Loop over an object's keys and values"
+  },
+  "For range": {
+    "prefix": "forr",
+    "body": [
+      "for ${1:i} in ${2:0}..${3:n} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Loop over a range (end excluded)"
+  },
+  "Try / catch": {
+    "prefix": "try",
+    "body": [
+      "try {",
+      "\t$1",
+      "} catch ${2:err} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Catch errors"
+  },
+  "Class": {
+    "prefix": "class",
+    "body": [
+      "class ${1:Name} {",
+      "\tmut ${2:field} = ${3:value}",
+      "",
+      "\tconstructor(${4:params}) {",
+      "\t\t$5",
+      "\t}",
+      "",
+      "\tfn ${6:method}() {",
+      "\t\t$0",
+      "\t}",
+      "}"
+    ],
+    "description": "Class with a field, a constructor and a method"
+  },
+  "On change": {
+    "prefix": "on",
+    "body": [
+      "on ${1:name} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Run a block whenever a global variable changes"
+  },
+  "On change (old, new)": {
+    "prefix": "onc",
+    "body": [
+      "on ${1:name} (${2:old}, ${3:new}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Run a block with the old and new value whenever a global variable changes"
+  },
+  "On change when": {
+    "prefix": "onw",
+    "body": [
+      "on ${1:name} (${2:old}, ${3:new}) when ${4:new != old} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Run a block when a global variable changes and a condition holds"
+  },
+  "Import": {
+    "prefix": "import",
+    "body": [
+      "import \"${1:module}\""
+    ],
+    "description": "Run another .lube file (next to this one) once"
+  },
+  "Print with interpolation": {
+    "prefix": "printi",
+    "body": [
+      "print(\"${1:label}: {${2:value}}\")"
+    ],
+    "description": "print() with an interpolated value"
+  },
+  "State function": {
+    "prefix": "fnref",
+    "body": [
+      "fn ${1:name}(&${2:state}${3:, args}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Function that changes its first argument (call it method style: x.name())"
+  },
+  "Unsafe block": {
+    "prefix": "unsafe",
+    "body": [
+      "unsafe {",
+      "\t$0",
+      "}"
+    ],
+    "description": "Explicit unsafe block for raw memory, C FFI, and low-level system operations"
+  }
+}

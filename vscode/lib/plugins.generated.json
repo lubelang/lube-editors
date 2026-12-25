@@ -1,0 +1,8650 @@
+{
+ "array": {
+  "doc": "n-dimensional Arrays of numbers, as numpy's.",
+  "functions": {
+   "array": [
+    [
+     "x",
+     "dtype?"
+    ],
+    ""
+   ],
+   "asarray": [
+    [
+     "x",
+     "dtype?"
+    ],
+    "x itself when it is an Array of that dtype already"
+   ],
+   "zeros": [
+    [
+     "arg1?",
+     "arg2?",
+     "...more"
+    ],
+    ""
+   ],
+   "ones": [
+    [
+     "...more"
+    ],
+    ""
+   ],
+   "empty": [
+    [
+     "...more"
+    ],
+    ""
+   ],
+   "full": [
+    [
+     "shape",
+     "value",
+     "dtype?"
+    ],
+    ""
+   ],
+   "zeros_like": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "ones_like": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "empty_like": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "full_like": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "arange": [
+    [
+     [
+      "stop"
+     ],
+     [
+      "start",
+      "stop?",
+      "step?",
+      "a?"
+     ]
+    ],
+    ""
+   ],
+   "linspace": [
+    [
+     "x",
+     "y",
+     "z?",
+     "a?"
+    ],
+    ""
+   ],
+   "logspace": [
+    [
+     "x",
+     "y",
+     "z?",
+     "a?"
+    ],
+    ""
+   ],
+   "eye": [
+    [
+     "n",
+     "m?",
+     "k?",
+     "dtype?"
+    ],
+    "ones on diagonal k"
+   ],
+   "identity": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "diag": [
+    [
+     "v",
+     "k?"
+    ],
+    "a matrix with v on diagonal k, or a matrix's diagonal k"
+   ],
+   "from_bytes": [
+    [
+     "bytes",
+     "dtype?",
+     "shape?"
+    ],
+    "an Array of those bytes (1 dimension unless a shape is given)"
+   ],
+   "reshape": [
+    [
+     "x",
+     "y",
+     "...more"
+    ],
+    ""
+   ],
+   "ravel": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "transpose": [
+    [
+     "x",
+     "...more"
+    ],
+    ""
+   ],
+   "swapaxes": [
+    [
+     "x",
+     "y",
+     "z"
+    ],
+    ""
+   ],
+   "expand_dims": [
+    [
+     "a",
+     "axis"
+    ],
+    "a new axis of length 1 there"
+   ],
+   "squeeze": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "broadcast_to": [
+    [
+     "a",
+     "shape",
+     "...more"
+    ],
+    "a view of a broadcast to that shape"
+   ],
+   "flip": [
+    [
+     "a",
+     "axis?"
+    ],
+    "reversed along an axis (or all of them); a view"
+   ],
+   "concatenate": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "stack": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "vstack": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "hstack": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "tile": [
+    [
+     "a",
+     "reps"
+    ],
+    "a repeated, reps times along each axis (a Number: along the last)"
+   ],
+   "repeat": [
+    [
+     "a",
+     "n",
+     "axis?"
+    ],
+    "each element n times (along an axis, or of the flattened Array)"
+   ],
+   "roll": [
+    [
+     "a",
+     "shift",
+     "axis?"
+    ],
+    "elements moved shift places along an axis (or the flattened Array), round the end"
+   ],
+   "negative": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "abs": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "absolute": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sqrt": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "exp": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "log": [
+    [
+     "x",
+     "base?"
+    ],
+    ""
+   ],
+   "log2": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "log10": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "log1p": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "expm1": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sin": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "cos": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "tan": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "arcsin": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "arccos": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "arctan": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sinh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "cosh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "tanh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "arcsinh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "arccosh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "arctanh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "floor": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "ceil": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "trunc": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "rint": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sign": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "square": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "reciprocal": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "cbrt": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "exp2": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "erf": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isnan": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isinf": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isfinite": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "logical_not": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "round": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "clip": [
+    [
+     "x",
+     "y",
+     "z"
+    ],
+    ""
+   ],
+   "add": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "subtract": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "multiply": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "divide": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "mod": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "remainder": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "power": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "pow": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "maximum": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "minimum": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "arctan2": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "atan2": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "hypot": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "fmod": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "floor_divide": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "copysign": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "less": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "less_equal": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "greater": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "greater_equal": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "equal": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "not_equal": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "logical_and": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "logical_or": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "logical_xor": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "where": [
+    [
+     "cond",
+     "y?",
+     "z?"
+    ],
+    "nonzero(cond); where(cond, x, y): x where cond is true, else y"
+   ],
+   "nonzero": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isclose": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "allclose": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "array_equal": [
+    [
+     "a",
+     "b"
+    ],
+    "the same shape and the same elements"
+   ],
+   "sum": [
+    [
+     "arg1",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "prod": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "mean": [
+    [
+     "a",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "std": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "var": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "min": [
+    [
+     "x",
+     "...more"
+    ],
+    ""
+   ],
+   "max": [
+    [
+     "x",
+     "...more"
+    ],
+    ""
+   ],
+   "amin": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "amax": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "argmin": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "argmax": [
+    [
+     "x?",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "any": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "all": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "ptp": [
+    [
+     "a",
+     "axis?",
+     "z?"
+    ],
+    "max - min"
+   ],
+   "cumsum": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "cumprod": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "count_nonzero": [
+    [
+     "a",
+     "axis?",
+     "z?"
+    ],
+    ""
+   ],
+   "average": [
+    [
+     "a",
+     "axis?",
+     "options?"
+    ],
+    ""
+   ],
+   "median": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "percentile": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "quantile": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "sort": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "argsort": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "unique": [
+    [
+     "a",
+     "options?"
+    ],
+    "the sorted distinct values; with options, a list [values, index?, inverse?, counts?] as numpy gives"
+   ],
+   "searchsorted": [
+    [
+     "a",
+     "v",
+     "options?"
+    ],
+    "where v would go in the sorted a (\"left\": before equal ones; \"right\": after)"
+   ],
+   "bincount": [
+    [
+     "x",
+     "options?"
+    ],
+    "how many times each whole number 0, 1, 2... is in x (or their weights' sum)"
+   ],
+   "matmul": [
+    [
+     "x",
+     "y"
+    ],
+    "====================================================================== Linear algebra ===================================================================="
+   ],
+   "dot": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "inner": [
+    [
+     "a",
+     "b"
+    ],
+    "over the last axes: a @ b.T for matrices"
+   ],
+   "outer": [
+    [
+     "a",
+     "b"
+    ],
+    "every element of a times every element of b (both flattened)"
+   ],
+   "trace": [
+    [
+     "a"
+    ],
+    "the sum of the diagonal"
+   ],
+   "det": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "slogdet": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "inv": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "solve": [
+    [
+     "a",
+     "b"
+    ],
+    ""
+   ],
+   "cholesky": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "qr": [
+    [
+     "a",
+     "options?"
+    ],
+    "\"reduced\" (numpy's default) or \"complete\""
+   ],
+   "svd": [
+    [
+     "a",
+     "options?"
+    ],
+    "[U, S, Vh] (U full unless full_matrices is false), or S alone"
+   ],
+   "eigh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "eigvalsh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "lstsq": [
+    [
+     "a",
+     "b",
+     "options?"
+    ],
+    "[x, residuals, rank, s], x minimizing |a x - b|"
+   ],
+   "pinv": [
+    [
+     "a",
+     "options?"
+    ],
+    ""
+   ],
+   "matrix_rank": [
+    [
+     "a"
+    ],
+    "how many singular values are more than the rounding errors' size"
+   ],
+   "norm": [
+    [
+     "x",
+     "ord?",
+     "axis?"
+    ],
+    "the 2-norm unless asked (vectors: a Number, inf, -inf, 0, 1, 2; matrices: \"fro\", \"nuc\", 1, -1, 2, -2, inf, -inf)"
+   ],
+   "seed": [
+    [
+     "n?"
+    ],
+    "from n (a whole number in 0..2^32-1), or from the clock"
+   ],
+   "rand": [
+    [
+     "arg1?",
+     "...more"
+    ],
+    ""
+   ],
+   "randn": [
+    [
+     "...more"
+    ],
+    ""
+   ],
+   "random": [
+    [
+     "size?"
+    ],
+    ""
+   ],
+   "random_sample": [
+    [
+     "x?"
+    ],
+    "random(size?) and standard_normal(size?)"
+   ],
+   "standard_normal": [
+    [
+     "x?"
+    ],
+    ""
+   ],
+   "uniform": [
+    [
+     "x?",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "normal": [
+    [
+     "x?",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "exponential": [
+    [
+     "x?",
+     "y?"
+    ],
+    ""
+   ],
+   "randint": [
+    [
+     "low",
+     "high?",
+     "size?"
+    ],
+    "whole numbers in low..high-1 (0..low-1 without high); int64"
+   ],
+   "choice": [
+    [
+     "a",
+     "size?",
+     "options?"
+    ],
+    "picks from a (or from 0..a-1, a a Number), as numpy's choice"
+   ],
+   "permutation": [
+    [
+     "x"
+    ],
+    "0..x-1 shuffled (x a Number), or x's rows shuffled; shuffle(x) is the same (a new Array: a plugin cannot change the caller's variable)"
+   ],
+   "shuffle": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "save": [
+    [
+     "arg1",
+     "a"
+    ],
+    ""
+   ],
+   "load": [
+    [
+     "x?"
+    ],
+    ""
+   ],
+   "loadtxt": [
+    [
+     "path",
+     "options?"
+    ],
+    ""
+   ],
+   "savetxt": [
+    [
+     "path",
+     "a",
+     "options?"
+    ],
+    ""
+   ],
+   "load_safetensors": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "save_safetensors": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "blas": [
+    [],
+    "which BLAS products use (\"Accelerate\", \"OpenBLAS\"...), or \"none\" (our own kernel)"
+   ],
+   "use_blas": [
+    [
+     "on"
+    ],
+    "products on the system's BLAS, or on our own kernel"
+   ],
+   "threads": [
+    [
+     "n?"
+    ],
+    "how many threads big loops use (n 0: one per core, as at first); gives the number"
+   ]
+  },
+  "types": {
+   "Array": {
+    "methods": {
+     "reshape": [
+      [
+       "x",
+       "...more"
+      ],
+      ""
+     ],
+     "flatten": [
+      [],
+      ""
+     ],
+     "ravel": [
+      [],
+      ""
+     ],
+     "transpose": [
+      [
+       "...more"
+      ],
+      ""
+     ],
+     "swapaxes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "squeeze": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "astype": [
+      [
+       "x"
+      ],
+      "====================================================================== Methods and properties ===================================================================="
+     ],
+     "copy": [
+      [],
+      ""
+     ],
+     "to_list": [
+      [],
+      ""
+     ],
+     "tolist": [
+      [],
+      ""
+     ],
+     "to_bytes": [
+      [],
+      ""
+     ],
+     "tobytes": [
+      [],
+      ""
+     ],
+     "item": [
+      [
+       "i?"
+      ],
+      "the one element (or the element at C-order position i) as a Number"
+     ],
+     "sum": [
+      [
+       "arg1?",
+       "y?"
+      ],
+      ""
+     ],
+     "prod": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "mean": [
+      [
+       "a?",
+       "y?"
+      ],
+      ""
+     ],
+     "std": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "var": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "min": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "max": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "argmin": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "argmax": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "any": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "all": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "cumsum": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "cumprod": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "dot": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "clip": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "round": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "sort": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "argsort": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "nonzero": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "shape": "",
+     "ndim": "",
+     "size": "",
+     "dtype": "",
+     "T": "",
+     "itemsize": "",
+     "nbytes": ""
+    },
+    "ops": [
+     "+",
+     "-",
+     "*",
+     "/",
+     "%",
+     "**",
+     "@",
+     "==",
+     "!=",
+     "<",
+     "<=",
+     ">",
+     ">=",
+     "neg",
+     "[]",
+     "[]=",
+     "len",
+     "copy",
+     "+=",
+     "-=",
+     "*=",
+     "/=",
+     "%="
+    ],
+    "ctor": [
+     [
+      "x",
+      "y?"
+     ],
+     "array(x, dtype?)"
+    ]
+   }
+  },
+  "constants": {
+   "pi": "",
+   "e": "",
+   "inf": "",
+   "nan": ""
+  },
+  "confirmed": true
+ },
+ "audio": {
+  "doc": "sound for games. A Sound holds samples (from a WAV file, or made in Lube), and each play of one is a Voice, mixed with the others on a thread of its own.",
+  "functions": {
+   "stop_all": [
+    [],
+    "every voice fades out."
+   ],
+   "set_volume": [
+    [
+     "x"
+    ],
+    "of everything (1: as it is)."
+   ],
+   "device": [
+    [],
+    "what sounds play on (\"Audio Queue\", \"ALSA\", \"waveOut\", or \"none\": silence), opening it if no sound has yet."
+   ]
+  },
+  "types": {
+   "Sound": {
+    "methods": {
+     "play": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "loop": [
+      [
+       "arg1?",
+       "y?"
+      ],
+      ""
+     ],
+     "duration": [
+      [],
+      "its length in seconds."
+     ],
+     "rate": [
+      [],
+      ""
+     ],
+     "channels": [
+      [],
+      ""
+     ],
+     "samples": [
+      [],
+      "its samples, -1 to 1 (stereo: left, right, left, ...)."
+     ],
+     "to_wav": [
+      [],
+      "a WAV file of it (16-bit), as Bytes: write_bytes(\"out.wav\", s.to_wav())."
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      [
+       "path?",
+       "y?",
+       "z?"
+      ],
+      [
+       "bytes?"
+      ]
+     ],
+     ""
+    ]
+   },
+   "Voice": {
+    "methods": {
+     "stop": [
+      [],
+      "it fades out at once (stopping one that has ended does nothing)."
+     ],
+     "is_playing": [
+      [],
+      "not ended, and not stopped."
+     ],
+     "set_volume": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "set_pan": [
+      [
+       "arg1"
+      ],
+      ""
+     ],
+     "set_speed": [
+      [
+       "arg1"
+      ],
+      "(Faster is higher, as a tape: 2 is an octave up; 0 holds it where it is.)"
+     ]
+    },
+    "properties": {},
+    "ops": []
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "cmath": {
+  "doc": "Python's cmath module, and complex numbers.",
+  "functions": {
+   "acos": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "acosh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "asin": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "asinh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "atan": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "atanh": [
+    [
+     "arg1"
+    ],
+    ""
+   ],
+   "cos": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "cosh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "exp": [
+    [
+     "arg1"
+    ],
+    ""
+   ],
+   "isclose": [
+    [
+     "a",
+     "b",
+     "options?"
+    ],
+    ""
+   ],
+   "isfinite": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isinf": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isnan": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "log": [
+    [
+     [
+      "z"
+     ],
+     [
+      "z",
+      "base?"
+     ]
+    ],
+    "as Python's, whose log(0, base) is -inf + nanj, not an error (only the base's log and the division can fail)"
+   ],
+   "log10": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "phase": [
+    [
+     "z"
+    ],
+    "the angle of z, from -pi to pi"
+   ],
+   "polar": [
+    [
+     "z"
+    ],
+    "[|z|, phase(z)]"
+   ],
+   "rect": [
+    [
+     "r",
+     "phi"
+    ],
+    "the Complex of length r at angle phi"
+   ],
+   "sin": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sinh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sqrt": [
+    [
+     "arg1"
+    ],
+    ""
+   ],
+   "tan": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "tanh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "abs": [
+    [
+     "z"
+    ],
+    "|z|, a Number; abs(x) for a Number, as Lube's own abs"
+   ],
+   "infj": [
+    [],
+    ""
+   ],
+   "nanj": [
+    [],
+    ""
+   ]
+  },
+  "types": {
+   "Complex": {
+    "methods": {
+     "conjugate": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "real": "",
+     "imag": ""
+    },
+    "ops": [
+     "+",
+     "-",
+     "*",
+     "/",
+     "**",
+     "==",
+     "!=",
+     "neg"
+    ],
+    "ctor": [
+     [
+      [],
+      [
+       "re?"
+      ],
+      [
+       "re?",
+       "im?"
+      ],
+      [
+       "z?"
+      ],
+      [
+       "arg1?"
+      ]
+     ],
+     ""
+    ]
+   }
+  },
+  "constants": {
+   "pi": "",
+   "e": "",
+   "tau": "",
+   "inf": "",
+   "nan": ""
+  },
+  "confirmed": true
+ },
+ "ffi": {
+  "doc": "",
+  "functions": {
+   "open": [
+    [
+     "x?"
+    ],
+    ""
+   ],
+   "errno": [
+    [],
+    "====================================================================== Module utilities ===================================================================="
+   ],
+   "strerror": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sizeof": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "alignof": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "cstr": [
+    [
+     "x"
+    ],
+    ""
+   ]
+  },
+  "types": {
+   "Lib": {
+    "methods": {
+     "sym": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "fn": [
+      [
+       "arg1",
+       "arg2",
+       "arg3"
+      ],
+      ""
+     ],
+     "close": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": []
+   },
+   "CFn": {
+    "methods": {
+     "call": [
+      [
+       "arg1?",
+       "y?",
+       "z?",
+       "a?",
+       "b?",
+       "c?",
+       "d?",
+       "e?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": []
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "fs": {
+  "doc": "files and folders.",
+  "functions": {
+   "open": [
+    [
+     "path",
+     "mode?"
+    ],
+    "r (read), w (write, emptied first), a (add at the end), r+ / w+ / a+ (both); always as bytes."
+   ],
+   "exists": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "is_dir": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "file_size": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "list_dir": [
+    [
+     "path"
+    ],
+    "the names in a folder (files and folders), sorted."
+   ],
+   "make_dir": [
+    [
+     "path"
+    ],
+    "makes the folder, and the folders it is in that are not there yet."
+   ],
+   "remove_file": [
+    [
+     "path"
+    ],
+    "removes a file, or an empty folder."
+   ],
+   "rename_file": [
+    [
+     "from",
+     "to"
+    ],
+    "renames (or moves) it, replacing `to` if it is there."
+   ],
+   "read_bytes": [
+    [
+     "path"
+    ],
+    "the whole file."
+   ],
+   "write_bytes": [
+    [
+     "path",
+     "bytes"
+    ],
+    "the file becomes these bytes."
+   ]
+  },
+  "types": {
+   "File": {
+    "methods": {
+     "read": [
+      [
+       "n?"
+      ],
+      "up to n bytes (fewer at the end); f.read(): the rest."
+     ],
+     "read_line": [
+      [],
+      "the next line, without its end (\"\\n\" or \"\\r\\n\"); an error at the end."
+     ],
+     "write": [
+      [
+       "x"
+      ],
+      "x's bytes (Bytes, or a str's); returns how many."
+     ],
+     "seek": [
+      [
+       "pos",
+       "from?"
+      ],
+      "from \"start\", \"current\" or \"end\"."
+     ],
+     "tell": [
+      [],
+      ""
+     ],
+     "size": [
+      [],
+      "its length in bytes (where it is reading stays)."
+     ],
+     "flush": [
+      [],
+      ""
+     ],
+     "eof": [
+      [],
+      "at the end (nothing more to read)."
+     ],
+     "close": [
+      [],
+      "closes it (closing it again does nothing)."
+     ]
+    },
+    "properties": {},
+    "ops": []
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "gfx": {
+  "doc": "2D graphics, drawn by Lube itself, pixel by pixel.",
+  "functions": {
+   "window": [
+    [
+     "width",
+     "height",
+     "title?",
+     "scale?"
+    ],
+    "one at a time."
+   ],
+   "image": [
+    [
+     "width",
+     "height",
+     "color?"
+    ],
+    ""
+   ],
+   "load_image": [
+    [
+     "path"
+    ],
+    ""
+   ],
+   "rgb": [
+    [
+     "r",
+     "g",
+     "b"
+    ],
+    "each 0 to 255."
+   ],
+   "rgba": [
+    [
+     "r",
+     "g",
+     "b",
+     "a"
+    ],
+    "each 0 to 255."
+   ],
+   "color": [
+    [
+     [
+      "arg1"
+     ],
+     [
+      "arg1"
+     ],
+     [
+      "arg1"
+     ],
+     [
+      "arg1"
+     ]
+    ],
+    ""
+   ],
+   "text_size": [
+    [
+     "text",
+     "scale?"
+    ],
+    "[width, height] in pixels."
+   ],
+   "keys": [
+    [],
+    "the names keys have."
+   ],
+   "pad_buttons": [
+    [],
+    "the names controllers' buttons have."
+   ]
+  },
+  "types": {
+   "Image": {
+    "methods": {
+     "width": [
+      [],
+      "====================================================================== Drawing (the methods of Image and Window alike) ===================================================================="
+     ],
+     "height": [
+      [],
+      ""
+     ],
+     "clear": [
+      [
+       "color?"
+      ],
+      "a window black, an image clear, unless told."
+     ],
+     "pixel": [
+      [
+       "x",
+       "y"
+      ],
+      "its color (transparent outside)."
+     ],
+     "set_pixel": [
+      [
+       "x",
+       "y",
+       "color"
+      ],
+      "that pixel becomes the color (no blending)."
+     ],
+     "line": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "rect": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "fill_rect": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "circle": [
+      [
+       "x",
+       "y",
+       "z",
+       "a"
+      ],
+      ""
+     ],
+     "fill_circle": [
+      [
+       "x",
+       "y",
+       "z",
+       "a"
+      ],
+      ""
+     ],
+     "fill_triangle": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b",
+       "c",
+       "d"
+      ],
+      ""
+     ],
+     "draw": [
+      [
+       "image",
+       "x",
+       "y",
+       "options?"
+      ],
+      "options {part: [x, y, w, h], scale, scale_x, scale_y, flip_x, flip_y, rotate (degrees, clockwise, around its middle), alpha (0 to 1)}."
+     ],
+     "text": [
+      [
+       "text",
+       "x",
+       "y",
+       "color?",
+       "scale?"
+      ],
+      ""
+     ],
+     "copy": [
+      [],
+      "a new Image of its pixels (of a window: what it has drawn)."
+     ],
+     "crop": [
+      [
+       "x",
+       "y",
+       "w",
+       "h"
+      ],
+      "a new Image of that part (transparent where it goes past the edge)."
+     ],
+     "to_png": [
+      [],
+      "a PNG of it, as Bytes."
+     ],
+     "save_png": [
+      [
+       "path"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x",
+      "y",
+      "z?"
+     ],
+     "image(width, height, color = transparent)."
+    ]
+   },
+   "Window": {
+    "methods": {
+     "width": [
+      [],
+      "====================================================================== Drawing (the methods of Image and Window alike) ===================================================================="
+     ],
+     "height": [
+      [],
+      ""
+     ],
+     "clear": [
+      [
+       "color?"
+      ],
+      "a window black, an image clear, unless told."
+     ],
+     "pixel": [
+      [
+       "x",
+       "y"
+      ],
+      "its color (transparent outside)."
+     ],
+     "set_pixel": [
+      [
+       "x",
+       "y",
+       "color"
+      ],
+      "that pixel becomes the color (no blending)."
+     ],
+     "line": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "rect": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "fill_rect": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "circle": [
+      [
+       "x",
+       "y",
+       "z",
+       "a"
+      ],
+      ""
+     ],
+     "fill_circle": [
+      [
+       "x",
+       "y",
+       "z",
+       "a"
+      ],
+      ""
+     ],
+     "fill_triangle": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b",
+       "c",
+       "d"
+      ],
+      ""
+     ],
+     "draw": [
+      [
+       "image",
+       "x",
+       "y",
+       "options?"
+      ],
+      "options {part: [x, y, w, h], scale, scale_x, scale_y, flip_x, flip_y, rotate (degrees, clockwise, around its middle), alpha (0 to 1)}."
+     ],
+     "text": [
+      [
+       "text",
+       "x",
+       "y",
+       "color?",
+       "scale?"
+      ],
+      ""
+     ],
+     "copy": [
+      [],
+      "a new Image of its pixels (of a window: what it has drawn)."
+     ],
+     "crop": [
+      [
+       "x",
+       "y",
+       "w",
+       "h"
+      ],
+      "a new Image of that part (transparent where it goes past the edge)."
+     ],
+     "to_png": [
+      [],
+      "a PNG of it, as Bytes."
+     ],
+     "save_png": [
+      [
+       "path"
+      ],
+      ""
+     ],
+     "is_open": [
+      [],
+      ""
+     ],
+     "close": [
+      [],
+      "it closes (again: nothing)."
+     ],
+     "events": [
+      [],
+      "what happened since it last asked: [{kind: \"key_down\", key: \"left\", repeat: false}, ...]."
+     ],
+     "present": [
+      [],
+      "shows what it has drawn, then waits for the next frame (60 a second; set_fps)."
+     ],
+     "key_down": [
+      [
+       "name"
+      ],
+      "whether that key is held down now."
+     ],
+     "mouse": [
+      [],
+      "{x, y, left, right, middle}."
+     ],
+     "set_title": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "set_fps": [
+      [
+       "n"
+      ],
+      "present() keeps to n frames a second (0: no waiting)."
+     ],
+     "set_fullscreen": [
+      [
+       "on"
+      ],
+      "the whole screen, or a window again."
+     ],
+     "is_fullscreen": [
+      [],
+      ""
+     ],
+     "show_cursor": [
+      [
+       "shown"
+      ],
+      "the mouse's arrow over the window, or none."
+     ],
+     "pads": [
+      [],
+      "the numbers of the controllers connected now."
+     ],
+     "pad": [
+      [
+       "n"
+      ],
+      "controller n now: {connected, name, a, b, ... (each button), left_x, left_y, right_x, right_y, left_trigger, right_trigger}."
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x",
+      "y",
+      "z?",
+      "a?"
+     ],
+     "window(width, height, title = \"Lube\", scale = 1): one at a time."
+    ]
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "learn": {
+  "doc": "machine learning on Arrays, as scikit-learn's.",
+  "functions": {
+   "train_test_split": [
+    [
+     "X",
+     "arg2?",
+     "options?",
+     "...more"
+    ],
+    "[X_train, X_test, y_train, y_test...]. Options: test_size, train_size (shares below 1, or counts), shuffle (true), random_state, stratify (labels whose shares both sides keep)."
+   ],
+   "cross_val_score": [
+    [
+     "model",
+     "X",
+     "y",
+     "options?"
+    ],
+    "the model fitted on all folds but one and scored on that one, for each fold: an Array of the scores. cv is the folds (5: StratifiedKFold for a classifier, else KFold) or a KFold or StratifiedKFold; scoring is the model's score(), a metric's name, or fn(model, X, y). The model may also be an object with fit(X, y) and score(X, y) methods of its own (fitted again for each fold: what fit returns is the fitted model when it is an object, since an instance cannot change itself when a plugin calls it)."
+   ],
+   "accuracy_score": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    "====================================================================== Classes ===================================================================="
+   ],
+   "precision_score": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "recall_score": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "f1_score": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "fbeta_score": [
+    [
+     "x",
+     "y",
+     "z",
+     "a?"
+    ],
+    ""
+   ],
+   "confusion_matrix": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "classification_report": [
+    [
+     "y_true",
+     "y_pred",
+     "options?"
+    ],
+    "sklearn's table, as text."
+   ],
+   "balanced_accuracy_score": [
+    [
+     "x",
+     "y"
+    ],
+    "balanced_accuracy_score: the mean recall of the classes in y_true."
+   ],
+   "mean_squared_error": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "root_mean_squared_error": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "mean_absolute_error": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "r2_score": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "explained_variance_score": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "log_loss": [
+    [
+     "y_true",
+     "y_proba",
+     "options?"
+    ],
+    "the mean of -log(probability of the true class); probabilities clipped to [eps, 1 - eps] and each row made to sum to 1. y_proba may be one column: the larger label's probability."
+   ],
+   "roc_auc_score": [
+    [
+     "y_true",
+     "y_score",
+     "z?"
+    ],
+    "two classes (y_score the larger's score), or more (y_score a column for each, one against the rest, averaged)."
+   ],
+   "silhouette_score": [
+    [
+     "X",
+     "labels"
+    ],
+    "the mean over samples of (b - a) / max(a, b), a the mean distance to its own cluster, b to the nearest other one."
+   ],
+   "adjusted_rand_score": [
+    [
+     "labels_true",
+     "labels_pred"
+    ],
+    "how alike two clusterings are, 1 for the same, about 0 by chance."
+   ],
+   "load_iris": [
+    [
+     "options?"
+    ],
+    "{data, target, feature_names, target_names}, or [X, y]."
+   ],
+   "make_blobs": [
+    [
+     "options?"
+    ],
+    "[X, y], blobs of normal samples round centers (a count, drawn in center_box, or the points themselves)."
+   ],
+   "make_classification": [
+    [
+     "options?"
+    ],
+    "[X, y], sklearn's way: normal clusters (each with a random covariance) at corners of a hypercube in the informative features, redundant features mixing those, the rest noise, and a share flip_y of the labels at random."
+   ],
+   "make_regression": [
+    [
+     "options?"
+    ],
+    "[X, y] (or [X, y, coef]): y a linear function of n_informative of the normal features, plus noise."
+   ],
+   "make_moons": [
+    [
+     "options?"
+    ],
+    "[X, y], two interleaving half circles."
+   ]
+  },
+  "types": {
+   "LinearRegression": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "Ridge": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "options?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "Lasso": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "ElasticNet": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "LogisticRegression": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "predict_proba": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "predict_log_proba": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "decision_function": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "LinearSVC": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "decision_function": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "KNeighborsClassifier": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "predict_proba": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "kneighbors": [
+      [
+       "X",
+       "n_neighbors?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "KNeighborsRegressor": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "kneighbors": [
+      [
+       "X",
+       "n_neighbors?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "DecisionTreeClassifier": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "predict_proba": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "get_depth": [
+      [],
+      ""
+     ],
+     "get_n_leaves": [
+      [],
+      ""
+     ],
+     "apply": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "DecisionTreeRegressor": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "get_depth": [
+      [],
+      ""
+     ],
+     "get_n_leaves": [
+      [],
+      ""
+     ],
+     "apply": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "RandomForestClassifier": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "predict_proba": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "RandomForestRegressor": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "GaussianNB": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "predict_proba": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "predict_log_proba": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "KMeans": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "predict": [
+      [
+       "X"
+      ],
+      ""
+     ],
+     "transform": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "fit_transform": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "score": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "fit_predict": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "DBSCAN": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "fit_predict": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "PCA": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "transform": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "fit_transform": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "inverse_transform": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "StandardScaler": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "transform": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "fit_transform": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "inverse_transform": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "MinMaxScaler": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "transform": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "fit_transform": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "inverse_transform": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "LabelEncoder": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "transform": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "fit_transform": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "inverse_transform": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "OneHotEncoder": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "transform": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "fit_transform": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "inverse_transform": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "PolynomialFeatures": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "fit": [
+      [
+       "X",
+       "y?"
+      ],
+      ""
+     ],
+     "transform": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "fit_transform": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "KFold": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "split": [
+      [
+       "X",
+       "y?"
+      ],
+      "a list of [train, test] index Arrays, one pair per fold."
+     ],
+     "get_n_splits": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "StratifiedKFold": {
+    "methods": {
+     "get_params": [
+      [],
+      "the options, as an object (those that are not set, such as a max_depth of none, left out)."
+     ],
+     "set_params": [
+      [
+       "options?"
+      ],
+      "changes options (as the constructor takes them); returns the model."
+     ],
+     "split": [
+      [
+       "X",
+       "y?"
+      ],
+      "a list of [train, test] index Arrays, one pair per fold."
+     ],
+     "get_n_splits": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "llm": {
+  "doc": "language models (llama.cpp's GGUF files), run on the CPU.",
+  "functions": {
+   "load": [
+    [
+     "path",
+     "options?"
+    ],
+    "a Model. Options: threads (0: array's), context (tokens it holds), mmap."
+   ]
+  },
+  "types": {
+   "Model": {
+    "methods": {
+     "tokenize": [
+      [
+       "text",
+       "options?"
+      ],
+      "token ids. bos and eos: as the model has it; special: false (true: special tokens' text in it, such as <|im_start|>, become those tokens)."
+     ],
+     "detokenize": [
+      [
+       "tokens",
+       "options?"
+      ],
+      "their text (special: with control tokens' text, such as </s>)"
+     ],
+     "forward": [
+      [
+       "tokens"
+      ],
+      "the tokens through the model after those it has seen (the cache): the logits for the token after the last, as a float32 Array."
+     ],
+     "generate": [
+      [
+       "prompt",
+       "options?"
+      ],
+      "the text the model writes after the prompt (a str, or a List of token ids). Options: max_tokens (256), temperature (0.8; 0: always the likeliest token), top_k (40; 0: all), top_p (0.95), repeat_penalty (1: none), seed (else array's generator as it is), stop (a str or a List of them: it ends before one), on_token (a function, given each piece of text as it comes; false from it stops). What the cache holds of the prompt already is not computed again."
+     ],
+     "reset": [
+      [],
+      "empties the cache"
+     ],
+     "tensor": [
+      [
+       "name"
+      ],
+      "its numbers as a float32 Array"
+     ]
+    },
+    "properties": {
+     "architecture": "",
+     "name": "",
+     "vocab_size": "",
+     "context_length": "",
+     "context": "",
+     "layers": "",
+     "embedding_length": "",
+     "heads": "",
+     "kv_heads": "",
+     "feed_forward_length": "",
+     "parameters": "",
+     "size": "",
+     "quantization": "the weights' format: general.file_type's name, else the type most of the weights have",
+     "bos": "",
+     "eos": "",
+     "tokens": "",
+     "metadata": "",
+     "tensors": "every tensor: {name, type, shape} (shape as numpy has it: rows first)"
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "path",
+      "y?"
+     ],
+     "load(path, options?): a Model. Options: threads (0: array's), context (tokens it holds), mmap."
+    ]
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "math": {
+  "doc": "Python's math module, all of it, for Lube's Numbers.",
+  "functions": {
+   "acos": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "acosh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "asin": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "asinh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "atan": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "atan2": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "atanh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "cbrt": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "ceil": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "comb": [
+    [
+     "n",
+     "k"
+    ],
+    "the ways to pick k of n, n! / (k! (n-k)!)"
+   ],
+   "copysign": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "cos": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "cosh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "degrees": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "dist": [
+    [
+     "p",
+     "q"
+    ],
+    "the distance between two points, Lists of their coordinates"
+   ],
+   "erf": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "erfc": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "exp": [
+    [
+     "arg1"
+    ],
+    ""
+   ],
+   "exp2": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "expm1": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "fabs": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "factorial": [
+    [
+     "arg1"
+    ],
+    "(0! to 170!, as perm_of works them out: filled when the plugin loads)"
+   ],
+   "floor": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "fma": [
+    [
+     "x",
+     "y",
+     "z"
+    ],
+    "x * y + z, rounded once"
+   ],
+   "fmax": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "fmin": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "fmod": [
+    [
+     "x",
+     "y"
+    ],
+    "x - n*y for the whole n that leaves it the sign of x (as C's fmod; Lube's % takes y's sign)"
+   ],
+   "frexp": [
+    [
+     "x"
+    ],
+    "[m, e], x = m * 2^e with m from 0.5 up to 1 (or [x, 0] for 0, inf and nan)"
+   ],
+   "fsum": [
+    [
+     "xs"
+    ],
+    "the sum, exactly rounded"
+   ],
+   "gamma": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "gcd": [
+    [
+     "a?",
+     "b?",
+     "...more"
+    ],
+    "the greatest common divisor (gcd() is 0)"
+   ],
+   "hypot": [
+    [
+     "x?",
+     "y?",
+     "...more"
+    ],
+    "the length of the vector"
+   ],
+   "isclose": [
+    [
+     "a",
+     "b",
+     "options?"
+    ],
+    "within either tolerance of each other"
+   ],
+   "isfinite": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isinf": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isnan": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isnormal": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isqrt": [
+    [
+     "n"
+    ],
+    "the whole part of n's square root"
+   ],
+   "issubnormal": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "lcm": [
+    [
+     "a?",
+     "b?",
+     "...more"
+    ],
+    "the least common multiple (lcm() is 1)"
+   ],
+   "ldexp": [
+    [
+     "x",
+     "i"
+    ],
+    "x * 2^i"
+   ],
+   "lgamma": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "log": [
+    [
+     [
+      "x"
+     ],
+     [
+      "x",
+      "base?"
+     ]
+    ],
+    ""
+   ],
+   "log10": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "log1p": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "log2": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "modf": [
+    [
+     "x"
+    ],
+    "[the fraction, the whole part], both with x's sign"
+   ],
+   "nextafter": [
+    [
+     "x",
+     "y",
+     "options?"
+    ],
+    "the Number steps after x toward y"
+   ],
+   "perm": [
+    [
+     "n",
+     "k?"
+    ],
+    "the ways to pick k of n in order, n! / (n-k)!; perm(n) is n!"
+   ],
+   "pow": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "prod": [
+    [
+     "xs",
+     "options?"
+    ],
+    "the product. Whole numbers multiply exactly (as Python's ints), until the first that is not: from there, as Numbers."
+   ],
+   "radians": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "remainder": [
+    [
+     "x",
+     "y"
+    ],
+    "x - n*y for the whole n nearest x/y (halfway: the even one); always exact"
+   ],
+   "signbit": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sin": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sinh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sqrt": [
+    [
+     "arg1"
+    ],
+    ""
+   ],
+   "sumprod": [
+    [
+     "xs",
+     "ys"
+    ],
+    "xs[0] * ys[0] + xs[1] * ys[1] + ..., in extended precision"
+   ],
+   "tan": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "tanh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "trunc": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "ulp": [
+    [
+     "x"
+    ],
+    "the value of x's last bit"
+   ]
+  },
+  "types": {},
+  "constants": {
+   "pi": "",
+   "e": "",
+   "tau": "",
+   "inf": "",
+   "nan": ""
+  },
+  "confirmed": true
+ },
+ "mem": {
+  "doc": "",
+  "functions": {
+   "ptr_size": [
+    [],
+    ""
+   ],
+   "page_size": [
+    [],
+    ""
+   ],
+   "endian": [
+    [],
+    ""
+   ],
+   "null": [
+    [],
+    ""
+   ],
+   "alloc": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "calloc": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "realloc": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "from_addr": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "copy": [
+    [
+     "x",
+     "y",
+     "z"
+    ],
+    ""
+   ],
+   "move": [
+    [
+     "x",
+     "y",
+     "z"
+    ],
+    ""
+   ],
+   "set": [
+    [
+     "x",
+     "y",
+     "z"
+    ],
+    ""
+   ],
+   "zero": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "cmp": [
+    [
+     "x",
+     "y",
+     "z"
+    ],
+    ""
+   ]
+  },
+  "types": {
+   "Ptr": {
+    "methods": {
+     "free": [
+      [],
+      ""
+     ],
+     "is_null": [
+      [],
+      ""
+     ],
+     "addr": [
+      [],
+      ""
+     ],
+     "offset": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "diff": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "read_i8": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_u8": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_i16": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_u16": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_i32": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_u32": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_i64": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_u64": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_f32": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_f64": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_ptr": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "read_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "read_cstr": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "write_i8": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_u8": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_i16": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_u16": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_i32": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_u32": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_i64": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_u64": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_f32": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_f64": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_ptr": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "write_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "write_cstr": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [
+     "+",
+     "-",
+     "==",
+     "!="
+    ]
+   },
+   "Buffer": {
+    "methods": {
+     "slice": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_i8": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_u8": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_i16": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_u16": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_i32": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_u32": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_i64": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_u64": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_f32": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_f64": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "set_i8": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_u8": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_i16": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_u16": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_i32": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_u32": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_i64": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_u64": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_f32": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_f64": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "read_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "write_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "to_bytes": [
+      [],
+      ""
+     ],
+     "fill": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero": [
+      [],
+      ""
+     ],
+     "copy_from": [
+      [
+       "x",
+       "y?",
+       "z?",
+       "a?"
+      ],
+      ""
+     ],
+     "ptr": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [
+     "len",
+     "[]",
+     "[]="
+    ],
+    "ctor": [
+     [
+      "x?"
+     ],
+     ""
+    ]
+   },
+   "Slice": {
+    "methods": {
+     "slice": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_i8": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_u8": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_i16": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_u16": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_i32": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_u32": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_i64": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_u64": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_f32": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "get_f64": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "set_i8": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_u8": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_i16": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_u16": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_i32": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_u32": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_i64": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_u64": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_f32": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_f64": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "read_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "write_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "to_bytes": [
+      [],
+      ""
+     ],
+     "fill": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero": [
+      [],
+      ""
+     ],
+     "copy_from": [
+      [
+       "x",
+       "y?",
+       "z?",
+       "a?"
+      ],
+      ""
+     ],
+     "ptr": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [
+     "len",
+     "[]",
+     "[]="
+    ]
+   },
+   "Arena": {
+    "methods": {
+     "alloc": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "slice": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "reset": [
+      [],
+      ""
+     ],
+     "used": [
+      [],
+      ""
+     ],
+     "capacity": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?"
+     ],
+     ""
+    ]
+   },
+   "Struct": {
+    "methods": {
+     "offset": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "pack": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "unpack": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "view": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "at": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ]
+    },
+    "properties": {
+     "size": "",
+     "align": "",
+     "fields": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "StructView": {
+    "methods": {
+     "get": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "set": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "to_object": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [
+     "[]",
+     "[]="
+    ]
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "net": {
+  "doc": "sockets, TCP and UDP, for games and their servers.",
+  "functions": {
+   "tcp_listen": [
+    [
+     "port",
+     "host?"
+    ],
+    "a server. Port 0 lets the system choose (s.port() says which)."
+   ],
+   "tcp_connect": [
+    [
+     "host",
+     "port",
+     "wait?"
+    ],
+    "a connection, made within `wait` seconds."
+   ],
+   "udp_open": [
+    [
+     "port?",
+     "host?"
+    ],
+    "a socket for packets."
+   ],
+   "poll": [
+    [
+     "sockets",
+     "wait?"
+    ],
+    "the sockets that have something to read (data, a connection to accept, or the other side closing), waiting up to `wait` seconds for one to. A game loop's wait for the next frame."
+   ]
+  },
+  "types": {
+   "Socket": {
+    "methods": {
+     "accept": [
+      [
+       "wait?"
+      ],
+      "the new connections (a List: empty if there are none yet)."
+     ],
+     "receive": [
+      [
+       "wait?"
+      ],
+      "what has arrived (Bytes: empty if nothing has). After the other side closes, it is empty and c.is_open() is false. On a UDP socket: the next packet's bytes (see packets() for who sent it)."
+     ],
+     "packets": [
+      [
+       "wait?"
+      ],
+      "every packet that has arrived, as {data, host, port} (empty if none has): reply with u.send_to(p.host, p.port, ...)."
+     ],
+     "send": [
+      [
+       "data"
+      ],
+      "sends it all (Bytes, or a str's bytes); false if the other side has closed the connection."
+     ],
+     "send_to": [
+      [
+       "host",
+       "port",
+       "data"
+      ],
+      "sends a packet; false if the system dropped it (as it may: packets can be lost)."
+     ],
+     "close": [
+      [],
+      "closes it (again: nothing). It also closes when nothing holds it."
+     ],
+     "is_open": [
+      [],
+      "not closed, and (a connection) not closed by the other side."
+     ],
+     "port": [
+      [],
+      "the port it has on this machine (the one the system chose, for port 0)."
+     ],
+     "peer": [
+      [],
+      "the other side of a connection, \"127.0.0.1:52431\"."
+     ]
+    },
+    "properties": {},
+    "ops": []
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "nn": {
+  "doc": "Tensors with gradients (autograd), layers, losses and optimizers, as PyTorch's torch and torch.nn.",
+  "functions": {
+   "tensor": [
+    [
+     "data",
+     "options?"
+    ],
+    ""
+   ],
+   "zeros": [
+    [
+     "...more"
+    ],
+    ""
+   ],
+   "ones": [
+    [
+     "...more"
+    ],
+    ""
+   ],
+   "rand": [
+    [
+     "...more"
+    ],
+    ""
+   ],
+   "randn": [
+    [
+     "arg1?",
+     "arg2?",
+     "options?",
+     "...more"
+    ],
+    ""
+   ],
+   "arange": [
+    [
+     [
+      "stop"
+     ],
+     [
+      "start",
+      "stop?",
+      "step?",
+      "a?"
+     ]
+    ],
+    ""
+   ],
+   "full": [
+    [
+     "shape",
+     "value",
+     "options?"
+    ],
+    ""
+   ],
+   "manual_seed": [
+    [
+     "n"
+    ],
+    "array's generator (randn, rand, dropout and the layers' starting weights draw from it)"
+   ],
+   "no_grad": [
+    [
+     "f"
+    ],
+    "f() with gradients off (nothing it computes records a graph); what f returns"
+   ],
+   "set_grad_enabled": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "is_grad_enabled": [
+    [],
+    ""
+   ],
+   "add": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "sub": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "mul": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "div": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "pow": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "matmul": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "exp": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "log": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sqrt": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "tanh": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "sigmoid": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "relu": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "gelu": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "silu": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "abs": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "leaky_relu": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "clamp": [
+    [
+     "x",
+     "y",
+     "z"
+    ],
+    ""
+   ],
+   "softmax": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "log_softmax": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "sum": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "mean": [
+    [
+     "x?",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "max": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "cat": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "stack": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "mse_loss": [
+    [
+     "arg1",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "l1_loss": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "cross_entropy": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "nll_loss": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "binary_cross_entropy": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "binary_cross_entropy_with_logits": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "dropout": [
+    [
+     "x",
+     "p?",
+     "training?"
+    ],
+    ""
+   ],
+   "layer_norm": [
+    [
+     "x",
+     "weight?",
+     "bias?",
+     "options?"
+    ],
+    ""
+   ],
+   "embedding": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "conv2d": [
+    [
+     "x",
+     "weight",
+     "bias?",
+     "options?"
+    ],
+    ""
+   ],
+   "max_pool2d": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "avg_pool2d": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "linear": [
+    [
+     "x",
+     "weight",
+     "bias?"
+    ],
+    "x weight^T + bias"
+   ],
+   "save": [
+    [
+     "path",
+     "tensors"
+    ],
+    "an object of Tensors (or Arrays) by name, or a module (its state_dict)"
+   ],
+   "load": [
+    [
+     "path"
+    ],
+    "an object of Tensors by name (wanting no gradients)"
+   ]
+  },
+  "types": {
+   "Linear": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "arg1?",
+      "arg2?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "Conv2d": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "Embedding": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "LayerNorm": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "Dropout": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "ReLU": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "Sigmoid": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "Tanh": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "GELU": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "SiLU": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "LeakyReLU": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "Softmax": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "LogSoftmax": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "Flatten": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "MaxPool2d": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "AvgPool2d": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "Sequential": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "arg1?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "MSELoss": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "L1Loss": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "CrossEntropyLoss": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "BCELoss": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "BCEWithLogitsLoss": {
+    "methods": {
+     "forward": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "parameters": [
+      [],
+      ""
+     ],
+     "train": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "eval": [
+      [],
+      ""
+     ],
+     "state_dict": [
+      [],
+      ""
+     ],
+     "load_state_dict": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "weight": "",
+     "bias": "",
+     "training": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?",
+      "a?"
+     ],
+     ""
+    ]
+   },
+   "SGD": {
+    "methods": {
+     "step": [
+      [],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ],
+     "set_lr": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {
+     "lr": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "Adam": {
+    "methods": {
+     "step": [
+      [],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ],
+     "set_lr": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {
+     "lr": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "arg1",
+      "options?"
+     ],
+     ""
+    ]
+   },
+   "AdamW": {
+    "methods": {
+     "step": [
+      [],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      ""
+     ],
+     "set_lr": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {
+     "lr": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x",
+      "y?"
+     ],
+     ""
+    ]
+   },
+   "Tensor": {
+    "methods": {
+     "backward": [
+      [
+       "x?",
+       "y?"
+      ],
+      "====================================================================== Tensors' methods, properties and operators ===================================================================="
+     ],
+     "detach": [
+      [],
+      "the same data, without the graph (and wanting no gradient)"
+     ],
+     "item": [
+      [],
+      ""
+     ],
+     "numpy": [
+      [],
+      ""
+     ],
+     "to_array": [
+      [],
+      "the data, as an Array of its own"
+     ],
+     "to_list": [
+      [],
+      ""
+     ],
+     "tolist": [
+      [],
+      ""
+     ],
+     "reshape": [
+      [
+       "arg1",
+       "...more"
+      ],
+      ""
+     ],
+     "view": [
+      [
+       "arg1",
+       "...more"
+      ],
+      ""
+     ],
+     "flatten": [
+      [],
+      ""
+     ],
+     "transpose": [
+      [
+       "d0",
+       "d1"
+      ],
+      "those two dimensions swapped"
+     ],
+     "permute": [
+      [
+       "arg1",
+       "...more"
+      ],
+      "the dimensions in that order"
+     ],
+     "unsqueeze": [
+      [
+       "d"
+      ],
+      "a new dimension of length 1 at d"
+     ],
+     "squeeze": [
+      [
+       "d?"
+      ],
+      "without dimensions of length 1 (or that one)"
+     ],
+     "sum": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "mean": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "max": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "argmax": [
+      [
+       "dim?"
+      ],
+      "positions (an Array; no gradient)"
+     ],
+     "exp": [
+      [],
+      ""
+     ],
+     "log": [
+      [],
+      ""
+     ],
+     "sqrt": [
+      [],
+      ""
+     ],
+     "tanh": [
+      [],
+      ""
+     ],
+     "sigmoid": [
+      [],
+      ""
+     ],
+     "relu": [
+      [],
+      ""
+     ],
+     "abs": [
+      [],
+      ""
+     ],
+     "softmax": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "log_softmax": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "pow": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "matmul": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "clamp": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "zero_grad": [
+      [],
+      "no gradient (as PyTorch's set_to_none)"
+     ],
+     "requires_grad_": [
+      [
+       "on?"
+      ],
+      "the Tensor itself, wanting gradients (or not)"
+     ],
+     "add_": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "sub_": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "mul_": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "copy_": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "fill_": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "zero_": [
+      [],
+      ""
+     ],
+     "astype": [
+      [
+       "dtype"
+      ],
+      "a copy of another dtype (no gradient)"
+     ]
+    },
+    "properties": {
+     "shape": "",
+     "ndim": "",
+     "dtype": "",
+     "data": "data: the Tensor's Array (a view of its own: changing it leaves the Tensor as it is)",
+     "grad": "grad: the gradient backward() gave (an Array), or zeros if there is none yet",
+     "has_grad": "",
+     "requires_grad": "",
+     "is_leaf": "",
+     "T": ""
+    },
+    "ops": [
+     "+",
+     "-",
+     "*",
+     "/",
+     "**",
+     "@",
+     "neg",
+     "==",
+     "!=",
+     "<",
+     "<=",
+     ">",
+     ">=",
+     "[]",
+     "len"
+    ],
+    "ctor": [
+     [
+      "x",
+      "y?"
+     ],
+     "tensor(data, {requires_grad, dtype})"
+    ]
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "random": {
+  "doc": "Python's random module, number for number.",
+  "functions": {
+   "seed": [
+    [
+     "arg1?",
+     "y?"
+    ],
+    ""
+   ],
+   "random": [
+    [],
+    ""
+   ],
+   "getrandbits": [
+    [
+     "k"
+    ],
+    ""
+   ],
+   "randbytes": [
+    [
+     "n"
+    ],
+    ""
+   ],
+   "randrange": [
+    [
+     "start",
+     "stop?",
+     "step?"
+    ],
+    ""
+   ],
+   "randint": [
+    [
+     "a",
+     "b"
+    ],
+    ""
+   ],
+   "choice": [
+    [
+     "xs"
+    ],
+    ""
+   ],
+   "shuffle": [
+    [
+     "xs"
+    ],
+    ""
+   ],
+   "sample": [
+    [
+     "xs",
+     "k",
+     "options?"
+    ],
+    ""
+   ],
+   "choices": [
+    [
+     "xs",
+     "weights?",
+     "options?"
+    ],
+    ""
+   ],
+   "uniform": [
+    [
+     "a",
+     "b"
+    ],
+    ""
+   ],
+   "triangular": [
+    [
+     "low?",
+     "high?",
+     "mode?"
+    ],
+    ""
+   ],
+   "normalvariate": [
+    [
+     "x?",
+     "y?"
+    ],
+    ""
+   ],
+   "gauss": [
+    [
+     "x?",
+     "y?"
+    ],
+    ""
+   ],
+   "lognormvariate": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "expovariate": [
+    [
+     "x?"
+    ],
+    ""
+   ],
+   "vonmisesvariate": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "gammavariate": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "betavariate": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "paretovariate": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "weibullvariate": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "binomialvariate": [
+    [
+     "x?",
+     "y?"
+    ],
+    ""
+   ],
+   "getstate": [
+    [],
+    ""
+   ],
+   "setstate": [
+    [
+     "s"
+    ],
+    ""
+   ]
+  },
+  "types": {
+   "Random": {
+    "methods": {
+     "seed": [
+      [
+       "arg1?",
+       "y?"
+      ],
+      ""
+     ],
+     "random": [
+      [],
+      ""
+     ],
+     "getrandbits": [
+      [
+       "k"
+      ],
+      ""
+     ],
+     "randbytes": [
+      [
+       "n"
+      ],
+      ""
+     ],
+     "randrange": [
+      [
+       "start",
+       "stop?",
+       "step?"
+      ],
+      ""
+     ],
+     "randint": [
+      [
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "choice": [
+      [
+       "xs"
+      ],
+      ""
+     ],
+     "shuffle": [
+      [
+       "xs"
+      ],
+      ""
+     ],
+     "sample": [
+      [
+       "xs",
+       "k",
+       "options?"
+      ],
+      ""
+     ],
+     "choices": [
+      [
+       "xs",
+       "weights?",
+       "options?"
+      ],
+      ""
+     ],
+     "uniform": [
+      [
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "triangular": [
+      [
+       "low?",
+       "high?",
+       "mode?"
+      ],
+      ""
+     ],
+     "normalvariate": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "gauss": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "lognormvariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "expovariate": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "vonmisesvariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "gammavariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "betavariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "paretovariate": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "weibullvariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "binomialvariate": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "getstate": [
+      [],
+      ""
+     ],
+     "setstate": [
+      [
+       "s"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "seed?"
+     ],
+     "a generator of its own, seeded as seed(a) seeds (none: from the system's randomness)"
+    ]
+   },
+   "SystemRandom": {
+    "methods": {
+     "seed": [
+      [
+       "arg1?",
+       "y?"
+      ],
+      ""
+     ],
+     "random": [
+      [],
+      ""
+     ],
+     "getrandbits": [
+      [
+       "k"
+      ],
+      ""
+     ],
+     "randbytes": [
+      [
+       "n"
+      ],
+      ""
+     ],
+     "randrange": [
+      [
+       "start",
+       "stop?",
+       "step?"
+      ],
+      ""
+     ],
+     "randint": [
+      [
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "choice": [
+      [
+       "xs"
+      ],
+      ""
+     ],
+     "shuffle": [
+      [
+       "xs"
+      ],
+      ""
+     ],
+     "sample": [
+      [
+       "xs",
+       "k",
+       "options?"
+      ],
+      ""
+     ],
+     "choices": [
+      [
+       "xs",
+       "weights?",
+       "options?"
+      ],
+      ""
+     ],
+     "uniform": [
+      [
+       "a",
+       "b"
+      ],
+      ""
+     ],
+     "triangular": [
+      [
+       "low?",
+       "high?",
+       "mode?"
+      ],
+      ""
+     ],
+     "normalvariate": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "gauss": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "lognormvariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "expovariate": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "vonmisesvariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "gammavariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "betavariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "paretovariate": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "weibullvariate": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "binomialvariate": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "getstate": [
+      [],
+      ""
+     ],
+     "setstate": [
+      [
+       "s"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "seed?"
+     ],
+     "the system's random bytes (a seed is let go of, as in Python)"
+    ]
+   }
+  },
+  "constants": {
+   "BPF": "",
+   "RECIP_BPF": "",
+   "LOG4": "",
+   "NV_MAGICCONST": "",
+   "SG_MAGICCONST": "",
+   "TWOPI": ""
+  },
+  "confirmed": true
+ },
+ "statistics": {
+  "doc": "Python's statistics module.",
+  "functions": {
+   "mean": [
+    [
+     "data"
+    ],
+    "exact, rounded once"
+   ],
+   "fmean": [
+    [
+     "data",
+     "weights?"
+    ],
+    "with floats, faster"
+   ],
+   "geometric_mean": [
+    [
+     "data"
+    ],
+    ""
+   ],
+   "harmonic_mean": [
+    [
+     "data",
+     "weights?"
+    ],
+    "exact, rounded once"
+   ],
+   "median": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "median_low": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "median_high": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "median_grouped": [
+    [
+     "data",
+     "interval?"
+    ],
+    "the median of data binned around its values, each bin interval wide"
+   ],
+   "mode": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "multimode": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "quantiles": [
+    [
+     "data",
+     "options?"
+    ],
+    "n - 1 cut points, dividing the data into n groups as likely as each other (\"inclusive\": the data is the whole population, its least and greatest the ends)"
+   ],
+   "variance": [
+    [
+     "data",
+     "xbar?"
+    ],
+    "the sample variance (xbar: the mean, when it is known)"
+   ],
+   "pvariance": [
+    [
+     "data",
+     "mu?"
+    ],
+    "the population variance"
+   ],
+   "stdev": [
+    [
+     "data",
+     "xbar?"
+    ],
+    ""
+   ],
+   "pstdev": [
+    [
+     "data",
+     "mu?"
+    ],
+    ""
+   ],
+   "covariance": [
+    [
+     "x",
+     "y"
+    ],
+    "the sample covariance"
+   ],
+   "correlation": [
+    [
+     "x",
+     "y",
+     "options?"
+    ],
+    "Pearson's coefficient, or with \"ranked\", Spearman's"
+   ],
+   "linear_regression": [
+    [
+     "x",
+     "y",
+     "options?"
+    ],
+    "{slope, intercept} of the line that fits best (least squares); proportional: through 0"
+   ],
+   "from_samples": [
+    [
+     "data"
+    ],
+    "the NormalDist of a sample (its mean and sample standard deviation, exact)"
+   ],
+   "kde": [
+    [
+     "data",
+     "h",
+     "kernel?"
+    ],
+    "a Kde, the estimated density of where data came from (h: the bandwidth)"
+   ],
+   "kde_random": [
+    [
+     "data",
+     "h",
+     "kernel?",
+     "options?"
+    ],
+    "a KdeRandom, which draws from kde(data, h, kernel)"
+   ]
+  },
+  "types": {
+   "NormalDist": {
+    "methods": {
+     "pdf": [
+      [
+       "x"
+      ],
+      "the probability density at x"
+     ],
+     "cdf": [
+      [
+       "x"
+      ],
+      "the probability of a value at most x"
+     ],
+     "inv_cdf": [
+      [
+       "p"
+      ],
+      "the value with the probability p of a value at most it"
+     ],
+     "quantiles": [
+      [
+       "n?"
+      ],
+      "the n - 1 values that cut it into n parts as likely as each other"
+     ],
+     "overlap": [
+      [
+       "e"
+      ],
+      "how much the two overlap, from 0 to 1 (the area under both their pdfs)"
+     ],
+     "zscore": [
+      [
+       "x"
+      ],
+      "how many standard deviations x is from the mean"
+     ],
+     "samples": [
+      [
+       "n",
+       "options?"
+      ],
+      "n random values of it (seed: a Random's seed; none: the plugin random's own generator)"
+     ]
+    },
+    "properties": {
+     "mean": "d.mean, d.median, d.mode: mu; d.stdev: sigma; d.variance: sigma^2",
+     "median": "d.mean, d.median, d.mode: mu; d.stdev: sigma; d.variance: sigma^2",
+     "mode": "d.mean, d.median, d.mode: mu; d.stdev: sigma; d.variance: sigma^2",
+     "stdev": "",
+     "variance": ""
+    },
+    "ops": [
+     "+",
+     "-",
+     "*",
+     "/",
+     "neg",
+     "==",
+     "!="
+    ],
+    "ctor": [
+     [
+      "mu?",
+      "sigma?"
+     ],
+     ""
+    ]
+   },
+   "Kde": {
+    "methods": {
+     "pdf": [
+      [
+       "x"
+      ],
+      "the estimated density at x"
+     ],
+     "cdf": [
+      [
+       "x"
+      ],
+      "the estimated probability of a value at most x"
+     ]
+    },
+    "properties": {},
+    "ops": []
+   },
+   "KdeRandom": {
+    "methods": {
+     "sample": [
+      [],
+      "one draw"
+     ],
+     "samples": [
+      [
+       "n"
+      ],
+      "n draws"
+     ]
+    },
+    "properties": {},
+    "ops": []
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "sync": {
+  "doc": "",
+  "functions": {
+   "fence": [
+    [],
+    "====================================================================== Module utilities ===================================================================="
+   ],
+   "yield": [
+    [],
+    ""
+   ]
+  },
+  "types": {
+   "AtomicInt": {
+    "methods": {
+     "load": [
+      [],
+      ""
+     ],
+     "store": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "add": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "sub": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "swap": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "cas": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "band": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "bor": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "bxor": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "min": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "max": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "init?"
+     ],
+     ""
+    ]
+   },
+   "AtomicBool": {
+    "methods": {
+     "load": [
+      [],
+      ""
+     ],
+     "store": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "swap": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "cas": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "init?"
+     ],
+     ""
+    ]
+   },
+   "Mutex": {
+    "methods": {
+     "lock": [
+      [],
+      ""
+     ],
+     "try_lock": [
+      [],
+      ""
+     ],
+     "unlock": [
+      [],
+      ""
+     ],
+     "with": [
+      [
+       "fn"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [],
+     ""
+    ]
+   },
+   "RwLock": {
+    "methods": {
+     "read_lock": [
+      [],
+      ""
+     ],
+     "read_unlock": [
+      [],
+      ""
+     ],
+     "write_lock": [
+      [],
+      ""
+     ],
+     "write_unlock": [
+      [],
+      ""
+     ],
+     "with_read": [
+      [
+       "fn"
+      ],
+      ""
+     ],
+     "with_write": [
+      [
+       "fn"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [],
+     ""
+    ]
+   },
+   "CondVar": {
+    "methods": {
+     "wait": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "notify_one": [
+      [],
+      ""
+     ],
+     "notify_all": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [],
+     ""
+    ]
+   },
+   "WaitGroup": {
+    "methods": {
+     "add": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "done": [
+      [],
+      ""
+     ],
+     "wait": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?"
+     ],
+     ""
+    ]
+   },
+   "Barrier": {
+    "methods": {
+     "wait": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "n"
+     ],
+     ""
+    ]
+   },
+   "SharedBuf": {
+    "methods": {
+     "read_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "write_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "atomic_load_i64": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "atomic_store_i64": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "atomic_add_i64": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "atomic_cas_i64": [
+      [
+       "x",
+       "y",
+       "z"
+      ],
+      ""
+     ],
+     "atomic_load_u32": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "atomic_store_u32": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "atomic_add_u32": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "ptr": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [
+     "len",
+     "[]",
+     "[]="
+    ],
+    "ctor": [
+     [
+      "size"
+     ],
+     ""
+    ]
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
+ "sys": {
+  "doc": "",
+  "functions": {
+   "env": [
+    [
+     "x",
+     "y?"
+    ],
+    "====================================================================== Environment, Process Info & High-Resolution Clocks ===================================================================="
+   ],
+   "has_env": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "set_env": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "unset_env": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "env_all": [
+    [],
+    ""
+   ],
+   "cwd": [
+    [],
+    ""
+   ],
+   "chdir": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "pid": [
+    [],
+    ""
+   ],
+   "ppid": [
+    [],
+    ""
+   ],
+   "uid": [
+    [],
+    ""
+   ],
+   "gid": [
+    [],
+    ""
+   ],
+   "platform": [
+    [],
+    ""
+   ],
+   "arch": [
+    [],
+    ""
+   ],
+   "hostname": [
+    [],
+    ""
+   ],
+   "clock_ns": [
+    [],
+    ""
+   ],
+   "wall_ns": [
+    [],
+    ""
+   ],
+   "sleep_ns": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "stat": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "lstat": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "chmod": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "symlink": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "readlink": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "realpath": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "umask": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "isatty": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "open_fd": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "fd_from_raw": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "pipe": [
+    [],
+    ""
+   ],
+   "poll": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "run": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "spawn": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "mmap": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "mmap_file": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "kill": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "signal_trap": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "signal_poll": [
+    [
+     "x"
+    ],
+    ""
+   ]
+  },
+  "types": {
+   "Fd": {
+    "methods": {
+     "read": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "write": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "seek": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "sync": [
+      [],
+      ""
+     ],
+     "truncate": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "dup": [
+      [],
+      ""
+     ],
+     "close": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "num": "",
+     "is_open": ""
+    },
+    "ops": []
+   },
+   "Process": {
+    "methods": {
+     "write": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "close_stdin": [
+      [],
+      ""
+     ],
+     "read": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "read_err": [
+      [
+       "x?"
+      ],
+      ""
+     ],
+     "wait": [
+      [],
+      ""
+     ],
+     "poll": [
+      [],
+      ""
+     ],
+     "kill": [
+      [
+       "x?"
+      ],
+      ""
+     ]
+    },
+    "properties": {
+     "pid": ""
+    },
+    "ops": []
+   },
+   "Mmap": {
+    "methods": {
+     "read_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "write_bytes": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "get_u32": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "set_u32": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "get_i64": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "set_i64": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "sync": [
+      [],
+      ""
+     ],
+     "close": [
+      [],
+      ""
+     ],
+     "ptr": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [
+     "len",
+     "[]",
+     "[]="
+    ]
+   }
+  },
+  "constants": {
+   "STDIN": "",
+   "STDOUT": "",
+   "STDERR": "",
+   "O_RDONLY": "",
+   "O_WRONLY": "",
+   "O_RDWR": "",
+   "O_CREAT": "",
+   "O_TRUNC": "",
+   "O_APPEND": "",
+   "O_EXCL": "",
+   "O_NONBLOCK": "",
+   "SEEK_SET": "",
+   "SEEK_CUR": "",
+   "SEEK_END": "",
+   "SIGINT": "",
+   "SIGTERM": "",
+   "SIGHUP": "",
+   "SIGUSR1": "",
+   "SIGUSR2": "",
+   "SIGKILL": ""
+  },
+  "confirmed": true
+ },
+ "web": {
+  "doc": "pages made of components, served over HTTP, safe by default.",
+  "functions": {
+   "html": [
+    [
+     "view"
+    ],
+    "the view as HTML text (for a page of one's own, or an email): no handlers in it."
+   ],
+   "field": [
+    [
+     "...more"
+    ],
+    ""
+   ],
+   "el": [
+    [
+     "tag",
+     "attributes?",
+     "arg3?",
+     "...more"
+    ],
+    "any element the helpers do not name."
+   ],
+   "raw": [
+    [
+     "html"
+    ],
+    "HTML that goes out as it is. Only for HTML the program made: never for what a request brought."
+   ]
+  },
+  "types": {
+   "Node": {
+    "methods": {},
+    "properties": {},
+    "ops": []
+   },
+   "App": {
+    "methods": {
+     "get": [
+      [
+       "arg1",
+       "arg2"
+      ],
+      ""
+     ],
+     "post": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "put": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "patch": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "delete": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "page": [
+      [
+       "path",
+       "arg2",
+       "options?"
+      ],
+      "a page: what fn gives (a component, or a view) as HTML, live."
+     ],
+     "static": [
+      [
+       "prefix",
+       "folder"
+      ],
+      "the files in folder, at prefix/..."
+     ],
+     "start": [
+      [
+       "port?"
+      ],
+      "listens (port 0: any free one), and gives the port."
+     ],
+     "step": [
+      [
+       "wait?"
+      ],
+      "serves what has come, waiting up to wait seconds (0: none) for something to."
+     ],
+     "serve": [
+      [
+       "port?"
+      ],
+      "listens (unless app.start() did), and serves until app.stop() (or Ctrl-C)."
+     ],
+     "stop": [
+      [],
+      "its pages leave, its connections end, and it stops listening (now, or once the step ends)."
+     ],
+     "port": [
+      [],
+      ""
+     ],
+     "pages": [
+      [],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [],
+    "ctor": [
+     [
+      "x?"
+     ],
+     ""
+    ]
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ }
+}

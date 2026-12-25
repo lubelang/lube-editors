@@ -1,0 +1,339 @@
+{
+  "name": "lube-lang",
+  "displayName": "Lube",
+  "description": "Lube language support: syntax highlighting, errors as you type (without running your code), hover docs, completion, signature help, go to definition, outline, snippets, and commands to run (with or without hot reload), build an executable, or use the REPL.",
+  "version": "0.8.0",
+  "publisher": "lube-lang",
+  "license": "UNLICENSED",
+  "engines": {
+    "vscode": "^1.82.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters",
+    "Snippets"
+  ],
+  "keywords": [
+    "lube",
+    "systems",
+    "scripting"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "In a folder you haven't trusted, the extension only runs a lube executable from your user settings (lube.path) or your PATH, never one inside the folder.",
+      "restrictedConfigurations": [
+        "lube.path"
+      ]
+    },
+    "virtualWorkspaces": {
+      "supported": "limited",
+      "description": "Checking, running and imports need files on disk."
+    }
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "lube",
+        "aliases": [
+          "Lube",
+          "lube"
+        ],
+        "extensions": [
+          ".lube"
+        ],
+        "firstLine": "^#!.*\\blube\\b",
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/lube.svg",
+          "dark": "./icons/lube.svg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "lube",
+        "scopeName": "source.lube",
+        "path": "./syntaxes/lube.tmLanguage.json"
+      },
+      {
+        "scopeName": "markdown.lube.codeblock",
+        "path": "./syntaxes/lube.markdown.json",
+        "injectTo": [
+          "text.html.markdown"
+        ],
+        "embeddedLanguages": {
+          "meta.embedded.block.lube": "lube"
+        }
+      }
+    ],
+    "snippets": [
+      {
+        "language": "lube",
+        "path": "./snippets/lube.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "lube.runFile",
+        "title": "Run File",
+        "category": "Lube",
+        "icon": "$(play)"
+      },
+      {
+        "command": "lube.debugFile",
+        "title": "Debug File",
+        "category": "Lube",
+        "icon": "$(debug-alt)"
+      },
+      {
+        "command": "lube.runFileHot",
+        "title": "Run File with Hot Reload",
+        "category": "Lube",
+        "icon": "$(flame)"
+      },
+      {
+        "command": "lube.buildFile",
+        "title": "Build Executable",
+        "category": "Lube",
+        "icon": "$(package)"
+      },
+      {
+        "command": "lube.startRepl",
+        "title": "Start REPL",
+        "category": "Lube",
+        "icon": "$(terminal)"
+      },
+      {
+        "command": "lube.sendToRepl",
+        "title": "Send Selection to REPL",
+        "category": "Lube"
+      }
+    ],
+    "menus": {
+      "editor/title/run": [
+        {
+          "command": "lube.runFile",
+          "when": "resourceLangId == lube",
+          "group": "navigation@0"
+        },
+        {
+          "command": "lube.debugFile",
+          "when": "resourceLangId == lube && resourceScheme == file",
+          "group": "navigation@1"
+        },
+        {
+          "command": "lube.runFileHot",
+          "when": "resourceLangId == lube && resourceScheme == file",
+          "group": "navigation@2"
+        },
+        {
+          "command": "lube.buildFile",
+          "when": "resourceLangId == lube && resourceScheme == file",
+          "group": "navigation@3"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "lube.runFile",
+          "when": "editorLangId == lube",
+          "group": "lube@1"
+        },
+        {
+          "command": "lube.debugFile",
+          "when": "editorLangId == lube && resourceScheme == file",
+          "group": "lube@2"
+        },
+        {
+          "command": "lube.runFileHot",
+          "when": "editorLangId == lube && resourceScheme == file",
+          "group": "lube@3"
+        },
+        {
+          "command": "lube.buildFile",
+          "when": "editorLangId == lube && resourceScheme == file",
+          "group": "lube@4"
+        },
+        {
+          "command": "lube.sendToRepl",
+          "when": "editorLangId == lube",
+          "group": "lube@5"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "lube.runFile",
+          "when": "resourceLangId == lube",
+          "group": "lube@1"
+        },
+        {
+          "command": "lube.debugFile",
+          "when": "resourceLangId == lube",
+          "group": "lube@2"
+        },
+        {
+          "command": "lube.runFileHot",
+          "when": "resourceLangId == lube",
+          "group": "lube@3"
+        },
+        {
+          "command": "lube.buildFile",
+          "when": "resourceLangId == lube",
+          "group": "lube@4"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "lube.runFile",
+          "when": "editorLangId == lube"
+        },
+        {
+          "command": "lube.debugFile",
+          "when": "editorLangId == lube && resourceScheme == file"
+        },
+        {
+          "command": "lube.runFileHot",
+          "when": "editorLangId == lube && resourceScheme == file"
+        },
+        {
+          "command": "lube.buildFile",
+          "when": "editorLangId == lube && resourceScheme == file"
+        },
+        {
+          "command": "lube.sendToRepl",
+          "when": "editorLangId == lube"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "lube.sendToRepl",
+        "key": "shift+enter",
+        "when": "editorTextFocus && editorLangId == lube && !findInputFocussed && !replaceInputFocussed && !suggestWidgetVisible"
+      },
+      {
+        "command": "lube.debugFile",
+        "key": "f5",
+        "when": "editorTextFocus && editorLangId == lube && resourceScheme == file && !inDebugMode"
+      }
+    ],
+    "taskDefinitions": [
+      {
+        "type": "lube",
+        "required": [
+          "file"
+        ],
+        "properties": {
+          "file": {
+            "type": "string",
+            "description": "The .lube file to run."
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Arguments for the script (its `args` list)."
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "run",
+              "hot",
+              "build"
+            ],
+            "default": "run",
+            "enumDescriptions": [
+              "Run the file.",
+              "Run it with hot reload (lube --hot): edits to its files apply while it runs.",
+              "Build a standalone executable (lube --build)."
+            ],
+            "description": "What to do with the file."
+          },
+          "output": {
+            "type": "string",
+            "description": "For mode \"build\": the executable to write (default: next to the file, named after it)."
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "For mode \"build\": options before the file, such as \"--small\" or \"--native\"."
+          }
+        }
+      }
+    ],
+    "problemMatchers": [
+      {
+        "name": "lube",
+        "owner": "lube-run",
+        "source": "lube",
+        "severity": "error",
+        "fileLocation": [
+          "autoDetect",
+          "${cwd}"
+        ],
+        "pattern": {
+          "regexp": "^((?:[A-Za-z]:)?[^<:\\s][^:]*\\.lube):(\\d+)(?::(\\d+))?: (?:syntax error|error): (.*)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "message": 4
+        }
+      }
+    ],
+    "configuration": {
+      "title": "Lube",
+      "properties": {
+        "lube.path": {
+          "type": "string",
+          "default": "",
+          "scope": "machine-overridable",
+          "markdownDescription": "Path to the `lube` executable. When empty, the extension uses `lube` from your `PATH`, then (in trusted folders only) a `lube` executable in the file's folder or one of its parents, up to the workspace folder."
+        },
+        "lube.diagnostics.enable": {
+          "type": "boolean",
+          "default": true,
+          "markdownDescription": "Show syntax errors, and the mistakes `lube` catches before a program starts (such as changing an `imut`), in the editor. Files are checked, never run."
+        },
+        "lube.diagnostics.onType": {
+          "type": "boolean",
+          "default": true,
+          "markdownDescription": "Check while you type. When off, files are checked when they are opened and saved."
+        },
+        "lube.build.flags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "--native",
+              "--fast",
+              "--small"
+            ]
+          },
+          "default": [],
+          "uniqueItems": true,
+          "markdownDescription": "Options for **Build Executable** (`lube --build`): `--native` compiles functions over Numbers, Bools, sized integers (`int8..uint64`), bitwise ops, and read-only `Bytes` to machine code (needs a C compiler and `LUBE_SRC`), `--fast` lets that code use wrapping machine arithmetic, `--small` makes the executable as small as it can be (needs a C compiler)."
+        }
+      }
+    },
+    "breakpoints": [
+      {
+        "language": "lube"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node test/run.js && node test/extension.test.js",
+    "sync": "node test/sync.js",
+    "package": "npx --yes @vscode/vsce@3 package --allow-missing-repository --skip-license",
+    "gen": "node tools/gen-plugins.js"
+  },
+  "devDependencies": {
+    "vscode-oniguruma": "^2.0.1",
+    "vscode-textmate": "^9.1.0"
+  }
+}
