@@ -2365,6 +2365,559 @@
   "constants": {},
   "confirmed": true
  },
+ "gfx3d": {
+  "doc": "3D math, cameras, meshes, OBJ loading, and Z-buffered software 3D rendering.",
+  "functions": {
+   "vec3": [
+    [
+     "x?",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "mat4": [
+    [
+     "x?"
+    ],
+    ""
+   ],
+   "identity": [
+    [],
+    ""
+   ],
+   "translate": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "scale": [
+    [
+     "x",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "rotate_x": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "rotate_y": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "rotate_z": [
+    [
+     "x"
+    ],
+    ""
+   ],
+   "rotate_axis": [
+    [
+     "x",
+     "y"
+    ],
+    ""
+   ],
+   "trs": [
+    [
+     "x",
+     "y",
+     "z"
+    ],
+    ""
+   ],
+   "look_at": [
+    [
+     "x",
+     "y",
+     "z?"
+    ],
+    ""
+   ],
+   "perspective": [
+    [
+     "x",
+     "y",
+     "z",
+     "a"
+    ],
+    ""
+   ],
+   "ortho": [
+    [
+     "x",
+     "y",
+     "z",
+     "a",
+     "b",
+     "c"
+    ],
+    ""
+   ],
+   "camera": [
+    [
+     "x?"
+    ],
+    ""
+   ],
+   "mesh": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "cube": [
+    [
+     "x?"
+    ],
+    ""
+   ],
+   "plane": [
+    [
+     "x?",
+     "y?",
+     "z?",
+     "a?"
+    ],
+    ""
+   ],
+   "sphere": [
+    [
+     "x?",
+     "y?",
+     "z?"
+    ],
+    ""
+   ],
+   "cylinder": [
+    [
+     "x?",
+     "y?",
+     "z?",
+     "a?"
+    ],
+    ""
+   ],
+   "parse_obj": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "load_obj": [
+    [
+     "x",
+     "y?"
+    ],
+    ""
+   ],
+   "renderer": [
+    [
+     "x?",
+     "y?"
+    ],
+    ""
+   ]
+  },
+  "types": {
+   "Vec3": {
+    "methods": {
+     "dot": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "cross": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "length": [
+      [],
+      ""
+     ],
+     "length_sq": [
+      [],
+      ""
+     ],
+     "normalize": [
+      [],
+      ""
+     ],
+     "distance": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "lerp": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "reflect": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "to_list": [
+      [],
+      ""
+     ]
+    },
+    "properties": {
+     "x": "",
+     "y": "",
+     "z": ""
+    },
+    "ops": [
+     "len",
+     "[]",
+     "+",
+     "-",
+     "neg",
+     "*",
+     "/",
+     "==",
+     "!="
+    ],
+    "ctor": [
+     [
+      "x?",
+      "y?",
+      "z?"
+     ],
+     ""
+    ]
+   },
+   "Mat4": {
+    "methods": {
+     "at": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "to_list": [
+      [],
+      ""
+     ],
+     "transpose": [
+      [],
+      ""
+     ],
+     "inverse": [
+      [],
+      ""
+     ],
+     "transform_point": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "transform_dir": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {},
+    "ops": [
+     "*",
+     "==",
+     "!=",
+     "[]"
+    ],
+    "ctor": [
+     [
+      "x?"
+     ],
+     ""
+    ]
+   },
+   "Camera": {
+    "methods": {
+     "look_at": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "set_pos": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "set_target": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "set_perspective": [
+      [
+       "x",
+       "y?",
+       "z?"
+      ],
+      ""
+     ],
+     "set_ortho": [
+      [
+       "x",
+       "y?",
+       "z?"
+      ],
+      ""
+     ],
+     "orbit": [
+      [
+       "x",
+       "y",
+       "z",
+       "a?"
+      ],
+      ""
+     ],
+     "forward": [
+      [],
+      ""
+     ],
+     "right": [
+      [],
+      ""
+     ],
+     "move_fps": [
+      [
+       "x",
+       "y",
+       "z?"
+      ],
+      ""
+     ],
+     "rotate_fps": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "view_matrix": [
+      [],
+      ""
+     ],
+     "proj_matrix": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "project": [
+      [
+       "x",
+       "y",
+       "z"
+      ],
+      ""
+     ],
+     "unproject": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b"
+      ],
+      ""
+     ]
+    },
+    "properties": {
+     "pos": "",
+     "target": "",
+     "up": "",
+     "fov": "",
+     "near": "",
+     "far": "",
+     "ortho": "",
+     "size": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?"
+     ],
+     ""
+    ]
+   },
+   "Mesh": {
+    "methods": {
+     "bounds": [
+      [],
+      ""
+     ],
+     "compute_normals": [
+      [],
+      ""
+     ],
+     "transform": [
+      [
+       "x"
+      ],
+      ""
+     ],
+     "merge": [
+      [
+       "x"
+      ],
+      ""
+     ]
+    },
+    "properties": {
+     "vertex_count": "",
+     "triangle_count": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "vertices",
+      "indices?"
+     ],
+     ""
+    ]
+   },
+   "Renderer": {
+    "methods": {
+     "clear": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "clear_depth": [
+      [
+       "x?",
+       "y?"
+      ],
+      ""
+     ],
+     "depth_at": [
+      [
+       "x",
+       "y"
+      ],
+      ""
+     ],
+     "set_ambient": [
+      [
+       "x",
+       "y?",
+       "z?"
+      ],
+      ""
+     ],
+     "clear_lights": [
+      [],
+      ""
+     ],
+     "set_light": [
+      [
+       "x",
+       "y?",
+       "z?"
+      ],
+      ""
+     ],
+     "add_dir_light": [
+      [
+       "x",
+       "y?",
+       "z?"
+      ],
+      ""
+     ],
+     "add_point_light": [
+      [
+       "x",
+       "y?",
+       "z?",
+       "a?"
+      ],
+      ""
+     ],
+     "set_fog": [
+      [
+       "x",
+       "y",
+       "z"
+      ],
+      ""
+     ],
+     "clear_fog": [
+      [],
+      ""
+     ],
+     "draw_mesh": [
+      [
+       "x",
+       "y",
+       "z",
+       "a?"
+      ],
+      ""
+     ],
+     "draw_line_3d": [
+      [
+       "x",
+       "y",
+       "z",
+       "a",
+       "b",
+       "c?"
+      ],
+      ""
+     ]
+    },
+    "properties": {
+     "width": "",
+     "height": "",
+     "light_count": ""
+    },
+    "ops": [],
+    "ctor": [
+     [
+      "x?",
+      "y?"
+     ],
+     ""
+    ]
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
  "learn": {
   "doc": "machine learning on Arrays, as scikit-learn's.",
   "functions": {

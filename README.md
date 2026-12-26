@@ -7,7 +7,7 @@
 <p>
   <img src="https://img.shields.io/badge/VS%20Code-v0.8.0-1D4ED8?style=for-the-badge&labelColor=1E293B&logo=visualstudiocode&logoColor=white" alt="VS Code v0.8.0" />&nbsp;
   <img src="https://img.shields.io/badge/Diagnostics-lube%20----check-047857?style=for-the-badge&labelColor=1E293B" alt="Live lube --check" />&nbsp;
-  <img src="https://img.shields.io/badge/Plugins-All%2017%20Supported-6D28D9?style=for-the-badge&labelColor=1E293B" alt="All 17 Plugins" />&nbsp;
+  <img src="https://img.shields.io/badge/Plugins-All%2018%20Supported-6D28D9?style=for-the-badge&labelColor=1E293B" alt="All 18 Plugins" />&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4338CA?style=for-the-badge&labelColor=1E293B" alt="MIT License" /></a>
 </p>
 
@@ -27,11 +27,11 @@
 
 ## Language & Plugin Coverage
 
-The VS Code extension stays automatically synchronized with [lubelang/lube](https://github.com/lubelang/lube) via `npm run sync` (zero drift across all 29 keywords, 147 built-ins, 21 types, and all 17 built-in plugins):
+The VS Code extension stays automatically synchronized with [lubelang/lube](https://github.com/lubelang/lube) via `npm run sync` (zero drift across all 29 keywords, 147 built-ins, 21 types, and all 18 built-in plugins):
 
 - **Core syntax:** `imut`/`mut`, `unsafe { ... }`, bitwise operators (`&`, `^`, `~`, `<<`, `>>`, `&=`, `^=`, `<<=`, `>>=`), sized integers (`int8..uint64`), type annotations, `#strict`, `on` reactivity, components, classes, pipes (`|`), ranges, string interpolation, `Bytes`, and `Money`.
 - **Systems plugins:** [![mem](https://img.shields.io/badge/mem-Raw%20Memory-B91C1C?style=flat&labelColor=1E293B)](https://github.com/lubelang/lube/blob/main/docs/systems.md) &nbsp;[![ffi](https://img.shields.io/badge/ffi-C%20ABI-C2410C?style=flat&labelColor=1E293B)](https://github.com/lubelang/lube/blob/main/docs/systems.md) &nbsp;[![sys](https://img.shields.io/badge/sys-POSIX%20%26%20OS-B45309?style=flat&labelColor=1E293B)](https://github.com/lubelang/lube/blob/main/docs/systems.md) &nbsp;[![sync](https://img.shields.io/badge/sync-Atomics%20%26%20Locks-BE185D?style=flat&labelColor=1E293B)](https://github.com/lubelang/lube/blob/main/docs/systems.md)
-- **Standard & AI plugins:** ![fs](https://img.shields.io/badge/fs-1D4ED8?style=flat) &nbsp;![net](https://img.shields.io/badge/net-1E40AF?style=flat) &nbsp;![audio](https://img.shields.io/badge/audio-0369A1?style=flat) &nbsp;![gfx](https://img.shields.io/badge/gfx-0E7490?style=flat) &nbsp;![web](https://img.shields.io/badge/web-0F766E?style=flat) &nbsp;![math](https://img.shields.io/badge/math-047857?style=flat) &nbsp;![cmath](https://img.shields.io/badge/cmath-065F46?style=flat) &nbsp;![statistics](https://img.shields.io/badge/statistics-15803D?style=flat) &nbsp;![random](https://img.shields.io/badge/random-166534?style=flat) &nbsp;![array](https://img.shields.io/badge/array-6D28D9?style=flat) &nbsp;![nn](https://img.shields.io/badge/nn-5B21B6?style=flat) &nbsp;![learn](https://img.shields.io/badge/learn-7E22CE?style=flat) &nbsp;![llm](https://img.shields.io/badge/llm-9D174D?style=flat)
+- **Standard & AI plugins:** ![fs](https://img.shields.io/badge/fs-1D4ED8?style=flat) &nbsp;![net](https://img.shields.io/badge/net-1E40AF?style=flat) &nbsp;![audio](https://img.shields.io/badge/audio-0369A1?style=flat) &nbsp;![gfx](https://img.shields.io/badge/gfx-0E7490?style=flat) &nbsp;![gfx3d](https://img.shields.io/badge/gfx3d-0284C7?style=flat) &nbsp;![web](https://img.shields.io/badge/web-0F766E?style=flat) &nbsp;![math](https://img.shields.io/badge/math-047857?style=flat) &nbsp;![cmath](https://img.shields.io/badge/cmath-065F46?style=flat) &nbsp;![statistics](https://img.shields.io/badge/statistics-15803D?style=flat) &nbsp;![random](https://img.shields.io/badge/random-166534?style=flat) &nbsp;![array](https://img.shields.io/badge/array-6D28D9?style=flat) &nbsp;![nn](https://img.shields.io/badge/nn-5B21B6?style=flat) &nbsp;![learn](https://img.shields.io/badge/learn-7E22CE?style=flat) &nbsp;![llm](https://img.shields.io/badge/llm-9D174D?style=flat)
 
 ---
 
