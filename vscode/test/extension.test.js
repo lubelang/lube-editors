@@ -274,11 +274,12 @@ test('tasks: run, hot reload and build', () => {
     const folder = { uri: vscode.Uri.file(dir), name: 'w' };
     const resolve = (def) => providers.task.resolveTask({ definition: { type: 'lube', ...def }, scope: folder, name: 't' });
     const argsOf = (t) => t.args[4].args[1];  // Task(def, scope, name, source, ProcessExecution(exe, args, opts))
+    const extExe = process.platform === 'win32' ? '.exe' : '';
     assert.deepStrictEqual(argsOf(resolve({ file: 'main.lube', args: ['a'] })), ['main.lube', 'a']);
     assert.deepStrictEqual(argsOf(resolve({ file: 'main.lube', mode: 'hot' })), ['--hot', 'main.lube']);
-    assert.deepStrictEqual(argsOf(resolve({ file: 'sub/main.lube', mode: 'build' })), ['--build', 'sub/main.lube', '-o', path.join('sub', 'main')]);
+    assert.deepStrictEqual(argsOf(resolve({ file: 'sub/main.lube', mode: 'build' })), ['--build', 'sub/main.lube', '-o', path.join('sub', 'main' + extExe)]);
     assert.deepStrictEqual(argsOf(resolve({ file: 'main.lube', mode: 'build', output: 'out/app' })), ['--build', 'main.lube', '-o', 'out/app']);
-    assert.deepStrictEqual(argsOf(resolve({ file: 'main.lube', mode: 'build', flags: ['--small'] })), ['--build', '--small', 'main.lube', '-o', 'main']);
+    assert.deepStrictEqual(argsOf(resolve({ file: 'main.lube', mode: 'build', flags: ['--small'] })), ['--build', '--small', 'main.lube', '-o', 'main' + extExe]);
     assert.strictEqual(resolve({ mode: 'hot' }), undefined);
 });
 
@@ -409,7 +410,7 @@ test('diagnostics: errors from lube, missing imports, and nothing runs', async (
         return;
     }
     config.path = lube;
-    const marker = path.join(dir, 'ran.txt');
+    const marker = path.join(dir, 'ran.txt').replace(/\\/g, '/');
     let list = await diagnose(mainFile, `import "missing"\nwrite_file("${marker}", "x")\nimut a = 1\na = 2\n`);
     assert.ok(list, 'no diagnostics were published');
     assert.deepStrictEqual(list.map((d) => [d.severity, d.range.start.line]), [['Error', 3], ['Warning', 0]]);
