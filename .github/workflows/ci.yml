@@ -1,0 +1,130 @@
+name: CI & Multi-Platform Release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test-unix:
+    name: ${{ matrix.label }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: Linux (x86_64)
+            runner: ubuntu-24.04
+          - label: Linux (arm64)
+            runner: ubuntu-24.04-arm
+          - label: macOS (arm64)
+            runner: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build Lube toolchain & run 49-test extension suite
+        run: |
+          git clone --depth 1 https://github.com/lubelang/lube.git "$RUNNER_TEMP/lube"
+          make -C "$RUNNER_TEMP/lube" -j4
+          cd vscode
+          npm ci
+          PATH="$RUNNER_TEMP/lube:$PATH" npm test
+
+  test-windows:
+    name: Windows (x86_64)
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          update: false
+          install: make git mingw-w64-ucrt-x86_64-gcc
+      - name: Build Lube on Windows
+        shell: msys2 {0}
+        run: |
+          rm -rf /tmp/lube-win
+          git clone --depth 1 https://github.com/lubelang/lube.git /tmp/lube-win
+          LDFLAGS="-static -s" make -C /tmp/lube-win -j4
+          mkdir -p "$RUNNER_TEMP/lube-bin"
+          cp -f /tmp/lube-win/lube.exe "$RUNNER_TEMP/lube-bin/"
+          cp -R /tmp/lube-win/plugins "$RUNNER_TEMP/lube-bin/"
+      - name: Run 49-test extension suite on Windows
+        shell: bash
+        run: |
+          cd vscode
+          npm ci
+          PATH="$RUNNER_TEMP/lube-bin:$PATH" npm test
+
+  package:
+    name: Package Universal .vsix & Archives
+    needs: [test-unix, test-windows]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Package VS Code / Lube Code .vsix & multi-platform bundles
+        run: |
+          VER="${GITHUB_REF_NAME#v}"
+          case "$VER" in [0-9]*) ;; *) VER="0.1.0" ;; esac
+          mkdir -p artifacts
+          cd vscode
+          npm ci
+          npx --yes @vscode/vsce@3 package --no-dependencies --allow-missing-repository --skip-license -o "../artifacts/lube-lang-${VER}.vsix"
+          cd ..
+          PKG="lube-editors-${VER}"
+          mkdir -p "stage/${PKG}"
+          cp -R vscode README.md LICENSE "stage/${PKG}/"
+          rm -rf "stage/${PKG}/vscode/node_modules"
+          tar -C stage -czf "artifacts/${PKG}.tar.gz" "${PKG}"
+          (cd stage && zip -qr "../artifacts/${PKG}.zip" "${PKG}")
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lube-editors-packages
+          path: artifacts/*
+
+  release:
+    name: Publish Multi-Platform Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [package]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: release_assets
+          merge-multiple: true
+      - name: Generate SHA256SUMS.txt & Deploy GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd release_assets
+          rm -f SHA256SUMS.txt
+          shasum -a 256 * > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --clobber *
+          else
+            gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
+              --title "Lube Editors & VS Code Extension ${GITHUB_REF_NAME}" \
+              --notes "Official multi-platform **Lube Language Extension (\`lube-lang-${GITHUB_REF_NAME#v}.vsix\`)** for VS Code, **Lube Code (\`lcode\`)**, Cursor, and Windsurf — verified across Linux (\`x86_64\` & \`arm64\`), macOS (\`arm64\`), and Windows (\`x86_64\`)." *
+          fi

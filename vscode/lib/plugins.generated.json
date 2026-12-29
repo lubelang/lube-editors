@@ -2879,6 +2879,27 @@
       [],
       ""
      ],
+     "begin_shadow_pass": [
+      [
+       "x",
+       "y?",
+       "z?",
+       "a?",
+       "b?"
+      ],
+      ""
+     ],
+     "draw_shadow": [
+      [
+       "x",
+       "y?"
+      ],
+      ""
+     ],
+     "clear_shadows": [
+      [],
+      ""
+     ],
      "draw_mesh": [
       [
        "x",
