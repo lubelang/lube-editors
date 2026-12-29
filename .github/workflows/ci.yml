@@ -40,7 +40,7 @@ jobs:
           make -C "$RUNNER_TEMP/lube" -j4
           cd vscode
           npm ci
-          PATH="$RUNNER_TEMP/lube:$PATH" npm test
+          LUBE="$RUNNER_TEMP/lube/lube" PATH="$RUNNER_TEMP/lube:$PATH" npm test
 
   test-windows:
     name: Windows (x86_64)
@@ -70,7 +70,8 @@ jobs:
         run: |
           cd vscode
           npm ci
-          PATH="$RUNNER_TEMP/lube-bin:$PATH" npm test
+          LUBE_EXE="$(cygpath -m "$RUNNER_TEMP")/lube-bin/lube.exe"
+          LUBE="$LUBE_EXE" npm test
 
   package:
     name: Package Universal .vsix & Archives

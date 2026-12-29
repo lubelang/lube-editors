@@ -12,12 +12,13 @@ const path = require('path');
 function fileArg(file, cwd) {
     let rel = path.relative(cwd, file);
     if (!rel || rel.startsWith('..') || path.isAbsolute(rel)) rel = file;
-    const parts = rel.split(path.sep).filter(Boolean);
+    const parts = rel.split(/[\\/]/).filter(Boolean);
     const tail = [];
     for (let i = parts.length - 1; i >= 0 && !/\s/.test(parts[i]) && parts[i] !== '..'; i--) tail.unshift(parts[i]);
     if (!tail.length) return null;
-    // a whole absolute path without spaces keeps its leading /
-    return (tail.length === parts.length && path.isAbsolute(rel) ? path.sep : '') + tail.join('/');
+    // a whole root-anchored path without spaces keeps its leading /
+    const lead = tail.length === parts.length && /^[\\/]/.test(rel) ? '/' : '';
+    return lead + tail.join('/');
 }
 
 // The command for one breakpoint {file, line (1-based), condition?, hitCondition?, logMessage?}.

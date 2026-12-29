@@ -617,7 +617,7 @@ test('lube: a clean program is not run, errors come back', () => {
         console.log('  (skipped: no lube executable; set LUBE=/path/to/lube)');
         return;
     }
-    const marker = path.join(require('os').tmpdir(), `lube-vscode-test-${process.pid}`);
+    const marker = path.join(require('os').tmpdir(), `lube-vscode-test-${process.pid}`).replace(/\\/g, '/');
     const clean = check(lube, `write_file("${marker}", "ran")\nprint("hello")\n`);
     assert.deepStrictEqual(clean, { status: 'ok' });
     assert.ok(!fs.existsSync(marker), 'the checked program ran');
