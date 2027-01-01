@@ -1873,6 +1873,15 @@
      "bytes"
     ],
     "the file becomes these bytes."
+   ],
+   "read_into": [
+    [
+     "b",
+     "f",
+     "n",
+     "a?"
+    ],
+    "adds up to n bytes of the file f to the end of b, with no copy in between, and returns how many (fewer at the end). read_into(&b, f, n, at): those at position `at`, and f goes on reading where it was."
    ]
   },
   "types": {

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.1
+
+- Lube 0.1.3: hover, completion and signature help for `Bytes` methods `number`, `wyhash`, `crc32c` and `clear`, and for `fs.read_into(&bytes, file, n, at?)`.
+- `npm run gen` knows plugin functions that change their first argument (`api->changer`).
+
 ## 0.8.0
 
 - Updated variable keywords from `let`/`var` to `imut`/`mut` across syntax highlighting, analysis, completion, outline, snippets, and tests.

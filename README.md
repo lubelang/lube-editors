@@ -5,7 +5,7 @@
 **Official editor integrations for the [Lube](https://github.com/lubelang/lube) programming language.**
 
 <p>
-  <img src="https://img.shields.io/badge/VS%20Code-v0.8.0-1D4ED8?style=for-the-badge&labelColor=1E293B&logo=visualstudiocode&logoColor=white" alt="VS Code v0.8.0" />&nbsp;
+  <img src="https://img.shields.io/badge/VS%20Code-v0.8.1-1D4ED8?style=for-the-badge&labelColor=1E293B&logo=visualstudiocode&logoColor=white" alt="VS Code v0.8.1" />&nbsp;
   <img src="https://img.shields.io/badge/Diagnostics-lube%20----check-047857?style=for-the-badge&labelColor=1E293B" alt="Live lube --check" />&nbsp;
   <img src="https://img.shields.io/badge/Plugins-All%2018%20Supported-6D28D9?style=for-the-badge&labelColor=1E293B" alt="All 18 Plugins" />&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4338CA?style=for-the-badge&labelColor=1E293B" alt="MIT License" /></a>
@@ -42,7 +42,7 @@ git clone https://github.com/lubelang/lube-editors.git
 cd lube-editors/vscode
 npm install
 npm run package
-code --install-extension lube-lang-0.8.0.vsix
+code --install-extension lube-lang-0.8.1.vsix
 ```
 
 ### Verify & Develop

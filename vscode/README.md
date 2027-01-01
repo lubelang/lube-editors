@@ -5,7 +5,7 @@
 **Full language support for [Lube](https://github.com/lubelang/lube) — syntax highlighting, live `lube --check` diagnostics, IntelliSense, tasks, REPL, and debugging.**
 
 <p>
-  <img src="https://img.shields.io/badge/Version-0.8.0-1D4ED8?style=flat&labelColor=1E293B" alt="Version 0.8.0" />&nbsp;
+  <img src="https://img.shields.io/badge/Version-0.8.1-1D4ED8?style=flat&labelColor=1E293B" alt="Version 0.8.1" />&nbsp;
   <img src="https://img.shields.io/badge/VS%20Code-%5E1.82.0-0E7490?style=flat&labelColor=1E293B&logo=visualstudiocode&logoColor=white" alt="VS Code ^1.82.0" />&nbsp;
   <img src="https://img.shields.io/badge/Plugins-18%20Built--in-6D28D9?style=flat&labelColor=1E293B" alt="18 Plugins" />&nbsp;
   <img src="https://img.shields.io/badge/Tests-49%20Passing-047857?style=flat&labelColor=1E293B" alt="49 Tests Passing" />&nbsp;
@@ -93,7 +93,7 @@ npm test           # analysis, TextMate grammar, and stand-in VS Code API tests 
 npm run sync       # compare keywords, built-ins, types & all 18 plugins with ../lube/src ($LUBE_SRC)
 npm run gen        # regenerate lib/plugins.generated.json from ../lube/src/plugins + ../lube/lube
 npm run package    # package lube-lang-<version>.vsix
-code --install-extension lube-lang-0.8.0.vsix
+code --install-extension lube-lang-0.8.1.vsix
 ```
 
 | File | Role |

@@ -217,7 +217,7 @@ function parsePlugin(name, files) {
         // a table's numbers of arguments, plus what the call adds to them (TABLE[i].min + 1)
         const offset = (expr) => +((/\+\s*(\d+)\s*$/.exec(expr) || [0, 0])[1]);
 
-        for (const m of flat.matchAll(/(?:api|lube)->function\(plugin,\s*("(\w+)"|[^,]+),\s*([\w[\].]+),\s*([^,]+),\s*([^)]+)\)/g)) {
+        for (const m of flat.matchAll(/(?:api|lube)->(?:function|changer)\(plugin,\s*("(\w+)"|[^,]+),\s*([\w[\].]+),\s*([^,]+),\s*([^)]+)\)/g)) {
             if (m[2]) plugin.functions[m[2]] = fnEntry(m[2], m[3], evalInt(m[4]), evalInt(m[5]), 0);
             else for (const e of tables[tableOf(m[1])] || []) plugin.functions[e.name] = fnEntry(e.name, e.fn, e.min, e.max, 0);
         }

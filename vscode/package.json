@@ -2,7 +2,7 @@
   "name": "lube-lang",
   "displayName": "Lube",
   "description": "Lube language support: syntax highlighting, errors as you type (without running your code), hover docs, completion, signature help, go to definition, outline, snippets, and commands to run (with or without hot reload), build an executable, or use the REPL.",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "publisher": "lube-lang",
   "license": "MIT",
   "engines": {

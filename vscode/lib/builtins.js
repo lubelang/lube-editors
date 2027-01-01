@@ -256,6 +256,10 @@ const BYTES_METHODS = {
     decode: [[], 'The bytes as a str (UTF-8).'],
     hex: [[], 'The bytes in hexadecimal: `Bytes("hi").hex()` is `"6869"`.'],
     slice: [['start?', 'end?'], 'The bytes from `start` up to (not including) `end`, as Bytes.'],
+    number: [['fallback'], 'The Number the bytes are the text of, or `fallback` if they are not one: `num(b.decode(), fallback)`, without the str in between.'],
+    wyhash: [['seed?'], 'A fast 64-bit hash, as a `uint64`. `seed`: a `uint64` or a whole Number, 0 or more.'],
+    crc32c: [[], 'The CRC-32C checksum, as used by iSCSI, ext4 and many file formats.'],
+    clear: [[], 'Empties the Bytes, and keeps their memory for what comes next. Changes the Bytes in place.'],
 };
 
 const MONEY_METHODS = {
@@ -315,6 +319,7 @@ const PLUGINS = {
             rename_file: [['from', 'to'], 'Renames or moves a file, replacing `to`.'],
             read_bytes: [['path'], 'The whole file, as Bytes.'],
             write_bytes: [['path', 'bytes'], 'Writes the Bytes to the file, replacing it.'],
+            read_into: [['&bytes', 'file', 'n', 'at?'], 'Adds up to `n` bytes of the File to the end of `bytes`, with no copy in between, and returns how many there were (fewer at the end of the file). With `at`, those at that position, and the File goes on reading where it was.'],
         },
         types: {
             File: {
