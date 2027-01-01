@@ -2948,6 +2948,40 @@
   "constants": {},
   "confirmed": true
  },
+ "json": {
+  "doc": "",
+  "functions": {
+   "null": [
+    [],
+    ""
+   ],
+   "parse": [
+    [
+     "arg1",
+     "options?"
+    ],
+    ""
+   ],
+   "stringify": [
+    [
+     "value",
+     "indent?"
+    ],
+    "indent is how many spaces a level is set in by, each thing on a line of its own"
+   ]
+  },
+  "types": {
+   "Null": {
+    "methods": {},
+    "properties": {},
+    "ops": [
+     "=="
+    ]
+   }
+  },
+  "constants": {},
+  "confirmed": true
+ },
  "learn": {
   "doc": "machine learning on Arrays, as scikit-learn's.",
   "functions": {

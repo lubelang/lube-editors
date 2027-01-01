@@ -797,6 +797,17 @@ const PLUGINS = {
             },
         },
     },
+    json: {
+        doc: 'JSON: text to Lube\'s own values and back. Objects, lists, text, Numbers and Bools are the same in both; JSON\'s null is `json.null()`.',
+        functions: {
+            parse: [['text', 'options?'], 'The value that JSON text (or `Bytes`) holds. `{comments: true}` also takes `//` and `/* */` comments and a comma after the last item. Text that isn\'t JSON is an error that says the line and column.'],
+            stringify: [['value', 'indent?'], 'The JSON text for `value`: on one line, or with `indent` (0 to 16) spaces for each level. A value JSON can\'t hold (a function, `Bytes`, `INF`) is an error that says where it is.'],
+            null: [[], 'JSON\'s null, a value of type `Null`: `x == json.null()` finds it, and it is written back as `null`.'],
+        },
+        types: {
+            Null: { doc: 'JSON\'s null, which Lube has no value of its own for. Made by `json.null()` and by `json.parse()`.', methods: {} },
+        },
+    },
     gfx3d: {
         doc: 'Built-in 3D software rendering engine targeting `gfx.Window` and `gfx.Image`: 3D math (`Vec3`, `Mat4`), cameras, mesh primitives, Wavefront `.obj` loading, and Z-buffered perspective-correct rasterization.',
         functions: {

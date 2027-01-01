@@ -363,6 +363,18 @@ test('systems plugins: mem, ffi, sys, sync hover, completion and signature help'
     for (const n of ['alloc', 'calloc', 'Buffer', 'Arena', 'Struct', 'Ptr']) assert.ok(afterMem.includes(n), `missing mem.${n}`);
 });
 
+test('json: hover and completion', () => {
+    const src = 'import json\nimut user = json.parse("[1]", {comments: true})\nprint(json.stringify(user, 2), user == json.null())\n';
+    const jdoc = makeDoc(path.join(dir, 'js.lube'), src);
+    const at = (needle, delta = 0) => jdoc.positionAt(src.indexOf(needle) + delta);
+    const hover = (needle) => providers.hover.provideHover(jdoc, at(needle, 1)).contents.value;
+    assert.ok(hover('parse').includes('parse(text, options?)'), hover('parse'));
+    assert.ok(hover('stringify').includes('stringify(value, indent?)'), hover('stringify'));
+    assert.ok(hover('null').includes('json.null()'), hover('null'));
+    const names = providers.completion.provideCompletionItems(jdoc, at('parse', 0)).map((i) => i.label);
+    for (const n of ['parse', 'stringify', 'null']) assert.ok(names.includes(n), `missing json.${n}`);
+});
+
 test('Money: builtins, methods and properties', () => {
     const src = 'imut price = m(19.99, "EUR")\nimut parts = price.split(3)\nprint(price.amount, price.format({code: true}))\n';
     const mdoc = makeDoc(path.join(dir, 'money.lube'), src);

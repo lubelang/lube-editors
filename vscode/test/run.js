@@ -351,7 +351,7 @@ test('plugin generator: parameters from comments, fitted to the numbers of argum
 
 test('plugins: generated contents (math, array, nn, random, mem, ffi, sys, sync)', () => {
     const P = PL.PLUGINS;
-    for (const n of ['math', 'cmath', 'statistics', 'random', 'array', 'nn', 'fs', 'net', 'audio', 'gfx', 'web', 'mem', 'ffi', 'sys', 'sync']) assert.ok(P[n], `no plugin ${n}`);
+    for (const n of ['math', 'cmath', 'statistics', 'random', 'array', 'nn', 'fs', 'net', 'audio', 'gfx', 'web', 'mem', 'ffi', 'sys', 'sync', 'json']) assert.ok(P[n], `no plugin ${n}`);
     assert.deepStrictEqual(P.math.functions.isclose[0], ['a', 'b', 'options?']);
     assert.ok('pi' in P.math.constants && 'tau' in P.math.constants);
     assert.ok(P.array.types.Array && 'shape' in P.array.types.Array.properties && P.array.types.Array.ops.includes('@'));
